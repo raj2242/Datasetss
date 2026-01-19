@@ -1,0 +1,1001 @@
+Age,Gender,Area,Income_Level,Occupation,Junk_Food_Type,Frequency_Per_Week,Avg_Calories_Per_Day,Sugary_Drinks_Per_Week,Late_Night_Eating,Physical_Activity,Screen_Time_Hours,Sleep_Hours,Smoking,Alcohol,BMI,BP_Level,Sugar_Level,Digestive_Issues,Health_Risk
+53,Female,Central Chennai,Middle,Labor,Pizza,0,2337,8,Yes,Low,4,7,No,No,17.4,Normal,Normal,No,Low
+43,Female,North Chennai,Middle,Labor,Chips,9,2528,8,No,Moderate,2,6,No,Yes,26.5,Elevated,Normal,Yes,Medium
+29,Female,Central Chennai,Middle,Labor,Samosa,10,2977,4,No,Low,3,4,No,Yes,30.3,High,Diabetic,Yes,High
+57,Female,South Chennai,Low,Student,Chips,13,1953,7,Yes,High,6,6,No,No,27.8,High,Diabetic,Yes,High
+22,Male,Central Chennai,Middle,Student,Shawarma,7,3509,9,No,Low,11,5,Yes,Yes,26.2,Elevated,Normal,No,Medium
+35,Female,North Chennai,Low,Labor,Burger,7,1891,0,Yes,Low,6,8,No,No,23.7,Elevated,Normal,No,Medium
+53,Male,North Chennai,Middle,Student,Chips,0,3256,8,Yes,Low,11,4,Yes,Yes,19.0,Normal,Normal,No,Low
+33,Male,Central Chennai,Low,Business,Samosa,8,2137,7,Yes,Low,2,4,No,No,25.6,Elevated,Normal,No,Medium
+37,Male,Central Chennai,High,Labor,Fried Rice,1,3303,5,Yes,Moderate,2,8,No,No,16.4,Normal,Normal,No,Low
+25,Female,North Chennai,Middle,Student,Burger,11,3516,2,Yes,Moderate,10,4,Yes,No,29.3,High,Diabetic,Yes,High
+25,Female,South Chennai,Low,IT,Pizza,8,2954,2,Yes,Low,3,8,Yes,Yes,20.8,Normal,Normal,No,Low
+38,Female,South Chennai,Low,Labor,Shawarma,0,2249,7,Yes,Low,8,4,No,No,17.3,Normal,Normal,No,Low
+50,Male,Central Chennai,Low,Labor,Pizza,11,2609,4,Yes,Moderate,11,6,No,Yes,30.4,High,Diabetic,Yes,High
+54,Male,South Chennai,High,Business,Samosa,9,2586,9,No,Low,5,4,No,No,27.9,High,Diabetic,Yes,High
+38,Male,North Chennai,High,Office,Samosa,13,2072,10,No,Moderate,8,7,Yes,No,29.7,High,Pre-diabetic,Yes,High
+17,Male,Central Chennai,Middle,Office,Pizza,13,2387,6,Yes,Moderate,9,8,Yes,Yes,28.2,High,Diabetic,Yes,High
+36,Male,North Chennai,Middle,Business,Burger,8,1976,4,Yes,Moderate,6,4,No,No,26.9,Elevated,Normal,Yes,Medium
+16,Male,North Chennai,Middle,Business,Pizza,3,3519,7,Yes,High,2,8,Yes,No,21.2,Normal,Normal,No,Low
+38,Female,South Chennai,High,Business,Chips,8,2630,9,Yes,High,5,7,No,Yes,23.3,Elevated,Normal,No,Medium
+58,Female,Central Chennai,Middle,Office,Pizza,6,2442,9,No,High,11,4,Yes,No,21.5,Normal,Normal,No,Low
+44,Female,Central Chennai,Middle,Business,Shawarma,10,2872,3,No,Low,4,4,No,Yes,27.5,High,Diabetic,Yes,High
+52,Female,South Chennai,Middle,Student,Shawarma,5,2366,1,Yes,Low,11,7,Yes,Yes,24.4,Elevated,Normal,No,Medium
+16,Male,North Chennai,Middle,Labor,Fried Rice,14,2465,2,Yes,Low,6,7,Yes,No,30.9,High,Diabetic,Yes,High
+35,Male,North Chennai,Low,Labor,Shawarma,4,3178,7,Yes,High,11,7,No,No,24.8,Elevated,Normal,No,Medium
+47,Female,North Chennai,Middle,IT,Pizza,10,3535,10,No,High,11,8,No,Yes,29.9,High,Diabetic,Yes,High
+26,Male,North Chennai,Middle,IT,Shawarma,8,3131,6,Yes,High,7,7,Yes,No,23.9,Elevated,Normal,Yes,Medium
+36,Female,Central Chennai,Middle,Labor,Burger,1,2667,1,No,Low,3,8,Yes,No,17.5,Normal,Normal,No,Low
+58,Female,Central Chennai,Low,Student,Shawarma,13,3453,5,No,High,8,6,Yes,No,28.5,High,Diabetic,Yes,High
+39,Female,South Chennai,Middle,Office,Chips,12,3598,8,Yes,Low,4,4,No,No,26.4,Elevated,Normal,Yes,Medium
+41,Male,South Chennai,Middle,Office,Burger,10,2869,3,No,Low,2,4,No,Yes,24.3,Elevated,Normal,No,Medium
+56,Female,Central Chennai,Middle,Student,Fried Rice,13,2101,8,No,Low,11,5,Yes,No,31.8,High,Diabetic,Yes,High
+42,Female,Central Chennai,Low,Office,Chips,11,2667,1,No,Low,4,6,No,No,27.5,High,Diabetic,Yes,High
+30,Female,North Chennai,Middle,Business,Pizza,1,2711,1,Yes,Moderate,10,7,No,Yes,20.6,Normal,Normal,No,Low
+29,Male,North Chennai,Middle,Labor,Pizza,10,2207,8,Yes,Low,11,7,No,No,32.2,High,Pre-diabetic,Yes,High
+58,Male,South Chennai,Middle,Labor,Pizza,11,3012,6,No,Moderate,12,6,No,Yes,29.5,High,Pre-diabetic,Yes,High
+17,Female,Central Chennai,Middle,Student,Chips,14,2621,6,No,Moderate,12,7,No,Yes,29.3,High,Pre-diabetic,Yes,High
+51,Male,South Chennai,Middle,Office,Chips,8,2952,0,No,High,7,5,Yes,No,27.2,High,Diabetic,Yes,High
+21,Male,Central Chennai,High,IT,Chips,11,2360,10,No,Moderate,12,8,Yes,No,26.3,Elevated,Normal,No,Medium
+35,Male,North Chennai,Low,IT,Burger,2,3360,5,No,Low,7,4,No,No,23.5,Elevated,Normal,Yes,Medium
+23,Male,South Chennai,High,Office,Samosa,7,3089,6,No,High,5,6,No,No,19.6,Normal,Normal,No,Low
+53,Male,South Chennai,Middle,IT,Burger,10,2941,10,Yes,High,9,4,No,No,26.5,Elevated,Normal,No,Medium
+32,Male,Central Chennai,Low,Student,Pizza,14,2263,5,Yes,Low,6,8,No,No,30.6,High,Pre-diabetic,Yes,High
+18,Male,North Chennai,Low,Student,Samosa,8,1943,5,No,Moderate,8,6,No,No,27.4,High,Diabetic,Yes,High
+39,Male,South Chennai,Low,Office,Shawarma,7,2241,1,No,Low,10,8,No,Yes,22.5,Normal,Normal,No,Low
+28,Male,North Chennai,Middle,IT,Pizza,3,3023,5,No,Low,6,7,Yes,Yes,18.1,Normal,Normal,No,Low
+23,Male,South Chennai,Middle,Student,Fried Rice,11,2980,3,Yes,Moderate,12,7,No,Yes,28.5,High,Pre-diabetic,Yes,High
+40,Female,North Chennai,Middle,Student,Burger,0,2286,8,No,High,6,7,Yes,No,20.9,Normal,Normal,No,Low
+16,Female,Central Chennai,Middle,Business,Chips,3,2659,0,No,Low,5,8,Yes,No,16.2,Normal,Normal,No,Low
+34,Male,South Chennai,Middle,Business,Burger,13,2957,7,Yes,High,7,8,No,Yes,28.1,High,Pre-diabetic,Yes,High
+42,Female,South Chennai,Low,Student,Chips,8,1947,4,Yes,High,3,8,Yes,Yes,23.9,Elevated,Normal,Yes,Medium
+21,Female,North Chennai,Low,Office,Samosa,1,3159,0,Yes,High,4,4,Yes,Yes,16.9,Normal,Normal,No,Low
+58,Male,North Chennai,Middle,Labor,Fried Rice,2,2894,3,Yes,Low,2,8,Yes,Yes,16.2,Normal,Normal,No,Low
+22,Male,South Chennai,Low,Labor,Samosa,9,3056,0,Yes,High,3,7,No,No,24.1,Elevated,Normal,No,Medium
+49,Male,Central Chennai,Low,Student,Fried Rice,7,3157,5,Yes,Low,3,5,No,No,24.0,Elevated,Normal,Yes,Medium
+28,Female,North Chennai,Middle,Student,Burger,5,2610,1,Yes,Moderate,9,8,Yes,Yes,21.5,Normal,Normal,No,Low
+31,Female,North Chennai,Middle,Student,Chips,7,2465,4,No,Low,9,5,No,No,27.5,High,Pre-diabetic,Yes,High
+50,Male,North Chennai,High,Office,Samosa,6,1889,6,No,Low,3,7,Yes,No,23.1,Elevated,Normal,Yes,Medium
+54,Male,South Chennai,High,Business,Fried Rice,13,3157,1,No,Moderate,7,8,No,No,29.5,High,Diabetic,Yes,High
+18,Male,South Chennai,Middle,Student,Pizza,12,1998,5,Yes,Low,6,4,No,Yes,30.9,High,Pre-diabetic,Yes,High
+16,Female,South Chennai,Middle,Student,Pizza,12,2984,5,Yes,Low,4,4,No,No,29.2,High,Pre-diabetic,Yes,High
+20,Female,South Chennai,Middle,IT,Samosa,4,2337,4,No,Low,6,5,No,Yes,20.4,Normal,Normal,No,Low
+56,Female,Central Chennai,Middle,Office,Chips,8,2944,4,Yes,Moderate,6,4,No,No,24.7,Elevated,Normal,No,Medium
+18,Female,Central Chennai,Low,Student,Samosa,3,2100,2,No,Low,6,4,No,No,18.4,Normal,Normal,No,Low
+43,Male,South Chennai,Middle,IT,Burger,5,2523,9,No,High,4,4,No,No,26.1,Elevated,Normal,No,Medium
+32,Male,Central Chennai,High,Labor,Fried Rice,1,3398,9,Yes,Low,4,7,No,Yes,19.5,Normal,Normal,No,Low
+40,Male,North Chennai,Middle,Student,Burger,14,2762,10,No,Low,5,4,No,Yes,25.3,Elevated,Normal,Yes,Medium
+58,Male,North Chennai,Middle,Student,Pizza,1,3259,1,Yes,Low,8,6,No,Yes,21.4,Normal,Normal,No,Low
+48,Female,North Chennai,Middle,IT,Fried Rice,1,1867,6,Yes,Moderate,3,8,Yes,No,14.2,Normal,Normal,No,Low
+24,Female,South Chennai,Low,Office,Samosa,9,3588,0,No,Low,11,4,Yes,Yes,28.1,High,Diabetic,Yes,High
+50,Male,North Chennai,Middle,Student,Burger,6,2258,5,Yes,Low,5,4,No,Yes,18.8,Normal,Normal,No,Low
+28,Male,Central Chennai,Low,Labor,Shawarma,12,3337,5,No,High,5,4,No,No,27.7,High,Pre-diabetic,Yes,High
+45,Female,South Chennai,Low,Student,Chips,1,2197,2,Yes,Moderate,2,6,No,No,20.2,Normal,Normal,No,Low
+29,Male,Central Chennai,Low,Labor,Chips,14,2419,1,Yes,Low,11,4,Yes,No,34.4,High,Diabetic,Yes,High
+22,Female,North Chennai,High,Business,Shawarma,14,3109,1,No,Low,9,4,Yes,Yes,31.8,High,Pre-diabetic,Yes,High
+28,Male,North Chennai,Low,Business,Pizza,11,3384,8,No,High,2,8,No,No,27.5,High,Diabetic,Yes,High
+37,Male,North Chennai,Middle,Labor,Fried Rice,14,2963,10,Yes,Low,9,6,No,Yes,27.8,High,Diabetic,Yes,High
+54,Male,South Chennai,Low,Office,Chips,12,2529,4,Yes,Low,8,6,Yes,No,29.7,High,Pre-diabetic,Yes,High
+35,Male,Central Chennai,High,Student,Shawarma,1,2355,6,No,Moderate,10,4,No,Yes,21.4,Normal,Normal,No,Low
+30,Male,South Chennai,Low,Student,Samosa,14,2580,4,Yes,Moderate,9,6,No,No,35.7,High,Pre-diabetic,Yes,High
+59,Male,South Chennai,Middle,Business,Shawarma,8,3413,6,No,Moderate,6,5,No,No,23.7,Elevated,Normal,No,Medium
+32,Male,North Chennai,High,Labor,Pizza,6,3551,3,No,Low,9,6,No,No,23.4,Elevated,Normal,No,Medium
+38,Female,South Chennai,High,Student,Pizza,10,2693,7,No,Low,12,6,No,No,27.8,High,Pre-diabetic,Yes,High
+40,Female,South Chennai,Low,Student,Burger,2,2409,10,No,Moderate,11,6,No,Yes,21.6,Normal,Normal,No,Low
+39,Female,North Chennai,High,Office,Chips,2,2547,9,Yes,Low,4,7,No,Yes,20.3,Normal,Normal,No,Low
+59,Female,South Chennai,Middle,IT,Burger,6,2081,10,No,Moderate,11,7,Yes,No,25.6,Elevated,Normal,Yes,Medium
+55,Female,North Chennai,Middle,Business,Shawarma,4,2460,9,No,Moderate,8,7,No,No,23.1,Elevated,Normal,Yes,Medium
+43,Male,North Chennai,Low,Business,Fried Rice,9,2723,6,Yes,Low,5,6,Yes,No,22.3,Normal,Normal,No,Low
+29,Male,North Chennai,Low,IT,Fried Rice,13,2795,9,No,High,6,5,Yes,No,24.2,Elevated,Normal,Yes,Medium
+59,Female,North Chennai,Middle,Student,Pizza,13,3401,4,Yes,High,10,6,No,No,28.9,High,Pre-diabetic,Yes,High
+15,Male,South Chennai,Middle,Office,Fried Rice,5,2545,10,Yes,Moderate,8,4,No,No,22.8,Normal,Normal,No,Low
+39,Female,North Chennai,Middle,Office,Fried Rice,12,3280,5,Yes,Low,5,5,No,Yes,27.1,High,Diabetic,Yes,High
+21,Female,North Chennai,Middle,Business,Fried Rice,11,1886,4,No,Low,7,7,No,No,26.3,Elevated,Normal,No,Medium
+23,Male,South Chennai,Middle,Office,Shawarma,7,2902,6,Yes,Moderate,11,8,No,Yes,23.4,Elevated,Normal,No,Medium
+38,Male,South Chennai,Low,IT,Fried Rice,8,3028,1,No,Low,12,5,No,Yes,27.3,High,Diabetic,Yes,High
+15,Male,Central Chennai,Middle,Student,Samosa,0,2590,4,No,High,8,7,No,No,15.4,Normal,Normal,No,Low
+58,Female,South Chennai,Low,IT,Fried Rice,2,3160,9,Yes,Low,11,5,No,No,20.3,Normal,Normal,No,Low
+22,Male,South Chennai,Middle,Labor,Fried Rice,10,3077,2,Yes,Moderate,10,5,Yes,No,27.4,High,Pre-diabetic,Yes,High
+38,Female,Central Chennai,Middle,Business,Burger,6,2103,8,No,Low,5,6,No,No,23.7,Elevated,Normal,No,Medium
+25,Female,South Chennai,High,Office,Shawarma,5,3203,5,Yes,Moderate,11,4,No,No,25.8,Elevated,Normal,Yes,Medium
+31,Female,South Chennai,Low,Labor,Pizza,6,1929,9,No,Low,4,8,No,Yes,25.2,Elevated,Normal,No,Medium
+22,Male,South Chennai,Low,Office,Burger,7,2395,2,Yes,Low,9,7,No,No,22.5,Normal,Normal,No,Low
+49,Male,South Chennai,Low,Student,Chips,5,3099,6,Yes,Low,2,5,No,No,17.4,Normal,Normal,No,Low
+49,Female,Central Chennai,Low,Student,Shawarma,2,3522,3,No,High,10,8,No,No,18.9,Normal,Normal,No,Low
+47,Male,South Chennai,Low,Student,Samosa,1,2357,2,Yes,Low,2,5,No,Yes,14.6,Normal,Normal,No,Low
+19,Male,South Chennai,High,Office,Shawarma,11,2698,7,Yes,High,3,4,No,Yes,32.8,High,Pre-diabetic,Yes,High
+56,Male,Central Chennai,Low,Labor,Chips,6,3006,3,Yes,High,9,8,Yes,No,21.1,Normal,Normal,No,Low
+53,Female,North Chennai,Low,Student,Chips,11,3091,10,Yes,Low,10,7,Yes,No,28.9,High,Pre-diabetic,Yes,High
+55,Female,Central Chennai,Middle,Labor,Chips,11,3145,0,Yes,Moderate,8,5,No,No,29.9,High,Diabetic,Yes,High
+42,Male,North Chennai,Middle,Office,Pizza,11,3335,5,No,Low,4,4,Yes,No,28.2,High,Pre-diabetic,Yes,High
+21,Female,Central Chennai,Middle,Labor,Fried Rice,10,3435,9,Yes,High,8,8,No,No,30.4,High,Diabetic,Yes,High
+23,Male,Central Chennai,Low,Office,Shawarma,0,1877,10,Yes,Moderate,7,5,No,No,17.5,Normal,Normal,No,Low
+22,Male,South Chennai,Middle,Office,Fried Rice,2,2583,10,No,Low,3,5,Yes,No,17.2,Normal,Normal,No,Low
+26,Male,North Chennai,Low,Business,Fried Rice,11,3162,0,Yes,Low,4,7,Yes,No,24.8,Elevated,Normal,Yes,Medium
+48,Male,South Chennai,Low,Office,Samosa,10,2473,4,Yes,Low,12,4,No,Yes,29.7,High,Pre-diabetic,Yes,High
+47,Female,North Chennai,High,Office,Chips,3,3379,6,No,High,11,6,No,No,20.7,Normal,Normal,No,Low
+37,Female,Central Chennai,Low,IT,Pizza,12,3332,5,No,Low,11,5,No,No,27.7,High,Pre-diabetic,Yes,High
+38,Female,Central Chennai,Middle,Student,Samosa,13,2037,1,No,Moderate,6,8,No,No,29.4,High,Diabetic,Yes,High
+51,Male,North Chennai,Middle,Business,Burger,0,2957,10,No,Low,11,7,No,Yes,19.5,Normal,Normal,No,Low
+49,Male,South Chennai,Low,Business,Pizza,4,3015,3,Yes,High,5,7,No,No,21.0,Normal,Normal,No,Low
+58,Male,South Chennai,High,Business,Fried Rice,9,3179,10,No,Low,3,5,No,No,27.0,High,Diabetic,Yes,High
+54,Female,South Chennai,Low,IT,Pizza,2,2077,1,Yes,Moderate,5,5,No,No,19.5,Normal,Normal,No,Low
+36,Male,South Chennai,Middle,Office,Chips,1,2841,10,Yes,Moderate,9,5,Yes,Yes,18.0,Normal,Normal,No,Low
+41,Female,Central Chennai,High,Student,Burger,14,2323,0,Yes,Moderate,6,6,No,No,31.6,High,Diabetic,Yes,High
+49,Female,Central Chennai,Middle,Labor,Chips,2,1979,2,Yes,Low,6,5,No,No,17.7,Normal,Normal,No,Low
+15,Female,Central Chennai,High,Office,Burger,7,1922,2,Yes,Low,11,4,Yes,No,23.0,Elevated,Normal,Yes,Medium
+49,Female,Central Chennai,Low,IT,Samosa,5,3069,6,No,Low,4,8,Yes,Yes,23.2,Elevated,Normal,Yes,Medium
+51,Female,Central Chennai,Middle,Office,Fried Rice,12,3557,0,Yes,Moderate,9,5,No,No,28.4,High,Diabetic,Yes,High
+28,Female,South Chennai,Low,Office,Burger,13,3196,8,Yes,Low,7,6,Yes,Yes,32.6,High,Diabetic,Yes,High
+17,Male,South Chennai,Middle,IT,Burger,6,2874,10,Yes,Moderate,3,8,Yes,Yes,23.3,Elevated,Normal,Yes,Medium
+15,Male,South Chennai,High,Business,Burger,11,2894,5,Yes,Low,3,7,No,No,25.6,Elevated,Normal,Yes,Medium
+19,Female,South Chennai,Low,Business,Pizza,5,2279,3,No,High,10,5,No,No,24.0,Elevated,Normal,Yes,Medium
+40,Female,Central Chennai,Middle,Student,Samosa,5,3383,2,Yes,High,8,8,No,No,26.8,Elevated,Normal,Yes,Medium
+28,Male,Central Chennai,Low,Student,Pizza,11,2842,2,Yes,Moderate,11,7,No,No,29.5,High,Pre-diabetic,Yes,High
+53,Female,Central Chennai,Middle,Business,Fried Rice,2,3597,1,Yes,Low,10,6,No,Yes,21.2,Normal,Normal,No,Low
+41,Female,North Chennai,Middle,Labor,Burger,11,1883,1,No,Low,7,4,No,No,26.9,Elevated,Normal,Yes,Medium
+23,Male,South Chennai,High,Office,Samosa,12,2978,9,Yes,Low,6,5,Yes,Yes,32.2,High,Pre-diabetic,Yes,High
+29,Female,South Chennai,Middle,Labor,Samosa,13,2364,4,Yes,Low,2,4,No,No,31.5,High,Pre-diabetic,Yes,High
+29,Female,Central Chennai,Low,Office,Shawarma,7,2418,8,Yes,Moderate,7,6,No,No,22.7,Normal,Normal,No,Low
+40,Female,South Chennai,Low,Business,Fried Rice,11,2156,1,Yes,Moderate,7,8,No,No,30.7,High,Diabetic,Yes,High
+56,Male,South Chennai,Low,Student,Samosa,6,2615,1,Yes,High,4,8,No,No,22.1,Normal,Normal,No,Low
+27,Male,Central Chennai,Low,Student,Burger,6,2446,5,No,Low,4,6,No,No,20.7,Normal,Normal,No,Low
+46,Male,North Chennai,Low,Labor,Burger,5,2242,9,No,Moderate,4,6,No,No,20.3,Normal,Normal,No,Low
+53,Female,North Chennai,High,Student,Samosa,4,2892,1,No,Moderate,4,5,No,Yes,22.7,Normal,Normal,No,Low
+46,Female,North Chennai,Middle,Business,Pizza,9,2322,3,Yes,Moderate,8,7,No,Yes,23.9,Elevated,Normal,Yes,Medium
+18,Male,Central Chennai,Middle,Labor,Fried Rice,7,1942,5,Yes,Low,11,4,No,No,23.1,Elevated,Normal,No,Medium
+44,Female,South Chennai,Low,Office,Burger,4,1991,4,Yes,Moderate,12,4,No,No,21.9,Normal,Normal,No,Low
+51,Female,Central Chennai,High,Student,Samosa,8,3210,0,No,Moderate,3,8,No,Yes,22.8,Normal,Normal,No,Low
+37,Female,Central Chennai,Middle,IT,Burger,8,2177,5,No,Moderate,11,8,No,Yes,23.7,Elevated,Normal,Yes,Medium
+53,Female,South Chennai,Low,Student,Samosa,0,2380,0,No,High,11,5,Yes,No,17.8,Normal,Normal,No,Low
+59,Female,North Chennai,Middle,Office,Fried Rice,5,2334,2,Yes,Low,3,6,Yes,No,23.1,Elevated,Normal,Yes,Medium
+29,Male,North Chennai,Middle,Labor,Samosa,6,3516,9,Yes,Low,4,4,No,Yes,23.5,Elevated,Normal,No,Medium
+57,Female,Central Chennai,Low,Office,Shawarma,2,3116,4,Yes,Moderate,11,5,No,Yes,19.5,Normal,Normal,No,Low
+43,Male,North Chennai,Middle,IT,Samosa,6,2832,9,No,Moderate,8,8,Yes,No,21.7,Normal,Normal,No,Low
+50,Female,Central Chennai,Middle,Business,Samosa,10,3094,4,No,Low,4,8,Yes,No,25.1,Elevated,Normal,Yes,Medium
+27,Male,Central Chennai,Low,Student,Fried Rice,10,3210,9,No,Moderate,8,4,No,Yes,27.3,High,Pre-diabetic,Yes,High
+46,Female,South Chennai,High,Labor,Samosa,6,1892,5,Yes,High,10,8,No,Yes,22.9,Normal,Normal,No,Low
+21,Male,South Chennai,High,Business,Fried Rice,13,2328,9,Yes,High,12,8,No,No,31.5,High,Diabetic,Yes,High
+36,Female,South Chennai,Middle,Office,Shawarma,12,2977,7,No,Low,11,7,No,No,29.3,High,Pre-diabetic,Yes,High
+42,Male,Central Chennai,Middle,Labor,Fried Rice,10,2204,4,No,High,12,6,No,No,28.1,High,Diabetic,Yes,High
+16,Female,South Chennai,Middle,Business,Burger,1,2639,10,Yes,Moderate,5,8,Yes,No,20.4,Normal,Normal,No,Low
+56,Male,North Chennai,Middle,Labor,Fried Rice,6,2972,0,Yes,Moderate,8,7,No,Yes,26.7,Elevated,Normal,Yes,Medium
+59,Female,North Chennai,Middle,IT,Shawarma,14,2688,4,Yes,Moderate,10,5,No,No,28.6,High,Pre-diabetic,Yes,High
+20,Male,Central Chennai,Low,IT,Chips,0,3090,2,Yes,High,9,8,Yes,No,14.2,Normal,Normal,No,Low
+42,Male,Central Chennai,Middle,Student,Samosa,4,2221,3,Yes,Moderate,9,5,No,Yes,21.2,Normal,Normal,No,Low
+42,Female,South Chennai,High,Student,Fried Rice,8,3441,7,No,Low,10,8,No,No,26.4,Elevated,Normal,No,Medium
+58,Female,Central Chennai,Middle,IT,Samosa,6,2271,6,Yes,Moderate,6,4,No,No,24.2,Elevated,Normal,Yes,Medium
+58,Male,Central Chennai,Low,Labor,Pizza,6,2692,10,Yes,Moderate,6,7,No,Yes,24.6,Elevated,Normal,No,Medium
+34,Female,North Chennai,Middle,IT,Burger,10,2346,4,Yes,Low,4,7,No,Yes,24.9,Elevated,Normal,No,Medium
+44,Male,North Chennai,Low,Student,Burger,12,2430,1,No,High,6,4,No,Yes,24.9,Elevated,Normal,Yes,Medium
+25,Male,South Chennai,Low,IT,Pizza,11,3349,5,No,Moderate,9,6,No,Yes,25.2,Elevated,Normal,No,Medium
+42,Male,Central Chennai,Low,IT,Pizza,1,3326,10,Yes,Moderate,6,7,No,No,19.1,Normal,Normal,No,Low
+39,Female,Central Chennai,Low,Labor,Fried Rice,7,2837,5,No,Low,5,5,No,No,25.9,Elevated,Normal,Yes,Medium
+53,Male,North Chennai,Middle,Business,Pizza,2,2577,9,No,Moderate,9,7,No,No,15.7,Normal,Normal,No,Low
+47,Male,Central Chennai,Middle,Student,Chips,14,3475,9,Yes,Low,8,6,No,Yes,33.2,High,Diabetic,Yes,High
+15,Female,North Chennai,Low,Labor,Samosa,7,2163,10,Yes,Low,7,5,No,No,25.1,Elevated,Normal,No,Medium
+41,Female,South Chennai,High,IT,Samosa,2,1918,5,No,Moderate,6,5,Yes,No,19.4,Normal,Normal,No,Low
+27,Female,North Chennai,High,IT,Shawarma,9,3061,8,No,Low,6,4,No,No,24.8,Elevated,Normal,Yes,Medium
+55,Female,Central Chennai,High,Business,Pizza,6,2345,10,No,Moderate,11,8,No,Yes,26.4,Elevated,Normal,Yes,Medium
+17,Male,South Chennai,Low,Student,Pizza,1,2992,7,No,Low,3,4,Yes,Yes,20.1,Normal,Normal,No,Low
+53,Male,North Chennai,Middle,Student,Chips,3,2321,7,No,Low,5,8,Yes,Yes,20.3,Normal,Normal,No,Low
+20,Male,North Chennai,High,Office,Burger,10,2433,0,Yes,Low,9,4,No,No,26.1,Elevated,Normal,Yes,Medium
+22,Male,South Chennai,Middle,Student,Burger,5,3480,4,Yes,High,9,8,Yes,No,25.1,Elevated,Normal,Yes,Medium
+41,Female,South Chennai,Low,Business,Samosa,10,2762,6,Yes,Moderate,12,7,Yes,No,27.4,High,Pre-diabetic,Yes,High
+23,Male,North Chennai,Low,Office,Samosa,8,2757,5,Yes,Moderate,2,5,No,No,24.7,Elevated,Normal,No,Medium
+51,Male,Central Chennai,Middle,Office,Fried Rice,4,3558,4,No,Low,3,8,Yes,Yes,19.9,Normal,Normal,No,Low
+47,Female,North Chennai,High,IT,Chips,12,2682,7,No,Low,6,7,No,No,26.4,Elevated,Normal,No,Medium
+56,Male,South Chennai,Middle,IT,Shawarma,8,3592,2,No,High,10,6,No,No,26.0,Elevated,Normal,No,Medium
+58,Male,North Chennai,Middle,Student,Shawarma,14,2579,5,Yes,Low,11,4,No,Yes,33.0,High,Pre-diabetic,Yes,High
+38,Male,South Chennai,Low,Office,Chips,4,2670,4,No,Low,12,6,No,Yes,21.3,Normal,Normal,No,Low
+29,Male,South Chennai,Middle,IT,Shawarma,9,2315,7,Yes,Moderate,12,7,No,No,26.9,Elevated,Normal,No,Medium
+46,Male,Central Chennai,High,Business,Burger,7,2737,3,Yes,Low,8,6,No,Yes,24.2,Elevated,Normal,No,Medium
+46,Male,South Chennai,Middle,IT,Shawarma,12,3220,7,No,High,11,6,No,Yes,31.0,High,Pre-diabetic,Yes,High
+38,Female,South Chennai,Middle,IT,Shawarma,12,2665,9,No,Moderate,6,7,No,No,27.3,High,Pre-diabetic,Yes,High
+55,Female,Central Chennai,High,Office,Chips,0,1905,1,No,Low,2,5,No,No,17.4,Normal,Normal,No,Low
+26,Male,South Chennai,Low,Office,Chips,6,2908,8,Yes,Low,7,8,No,Yes,23.3,Elevated,Normal,Yes,Medium
+53,Male,Central Chennai,Middle,Labor,Shawarma,3,2013,8,Yes,Low,9,4,No,No,20.7,Normal,Normal,No,Low
+16,Female,Central Chennai,Low,Business,Pizza,4,2944,9,Yes,High,8,8,No,No,19.1,Normal,Normal,No,Low
+17,Male,South Chennai,Middle,Office,Chips,5,2955,9,Yes,Moderate,3,4,No,No,20.6,Normal,Normal,No,Low
+51,Male,South Chennai,Middle,Student,Fried Rice,4,2649,5,No,Low,6,8,No,Yes,21.2,Normal,Normal,No,Low
+31,Male,North Chennai,Middle,Business,Fried Rice,11,1996,3,No,Low,12,6,No,No,28.0,High,Diabetic,Yes,High
+16,Female,Central Chennai,Middle,Business,Burger,0,1818,3,No,Moderate,5,5,No,No,17.0,Normal,Normal,No,Low
+16,Male,North Chennai,Middle,Office,Shawarma,11,2441,5,Yes,Moderate,10,6,Yes,No,29.3,High,Pre-diabetic,Yes,High
+42,Female,South Chennai,High,Business,Pizza,8,2835,4,No,Low,11,5,No,Yes,27.9,High,Diabetic,Yes,High
+37,Male,North Chennai,Middle,Office,Burger,1,2904,5,Yes,Low,2,7,No,Yes,19.6,Normal,Normal,No,Low
+51,Female,Central Chennai,Low,IT,Shawarma,8,2129,6,No,Low,7,4,No,No,24.2,Elevated,Normal,No,Medium
+46,Female,North Chennai,Middle,Labor,Chips,9,2665,6,Yes,Moderate,4,4,Yes,Yes,27.5,High,Diabetic,Yes,High
+47,Male,Central Chennai,Middle,IT,Fried Rice,1,2573,8,Yes,High,12,7,No,No,23.4,Elevated,Normal,No,Medium
+15,Female,South Chennai,Low,Office,Samosa,8,2191,7,Yes,Low,10,8,No,Yes,25.1,Elevated,Normal,No,Medium
+33,Male,South Chennai,High,Office,Pizza,5,2436,5,No,Moderate,6,7,No,Yes,21.5,Normal,Normal,No,Low
+16,Female,Central Chennai,High,IT,Samosa,10,2106,5,Yes,Low,7,7,No,No,25.7,Elevated,Normal,Yes,Medium
+58,Male,South Chennai,Low,Student,Fried Rice,8,3090,4,Yes,Low,12,5,No,Yes,24.0,Elevated,Normal,No,Medium
+40,Male,South Chennai,High,Student,Samosa,12,3270,0,No,Low,10,7,No,No,30.4,High,Diabetic,Yes,High
+46,Female,South Chennai,Low,Student,Chips,5,3264,8,Yes,High,10,4,No,Yes,23.2,Elevated,Normal,No,Medium
+20,Male,South Chennai,Low,Office,Shawarma,5,2694,8,Yes,Moderate,9,6,No,No,22.2,Normal,Normal,No,Low
+46,Male,Central Chennai,Low,Business,Chips,12,2451,8,Yes,Moderate,10,5,No,No,30.7,High,Diabetic,Yes,High
+18,Female,North Chennai,High,Office,Samosa,10,2640,10,Yes,Low,5,5,No,Yes,28.1,High,Pre-diabetic,Yes,High
+25,Male,North Chennai,Middle,Business,Chips,13,2825,7,No,Low,7,8,No,No,27.5,High,Pre-diabetic,Yes,High
+31,Male,South Chennai,Low,IT,Fried Rice,1,2319,9,No,Low,6,6,Yes,Yes,17.1,Normal,Normal,No,Low
+52,Female,North Chennai,Middle,Labor,Pizza,7,3585,2,Yes,Moderate,6,5,No,No,22.8,Normal,Normal,No,Low
+38,Female,North Chennai,Middle,Business,Chips,2,3474,0,No,Low,5,7,No,No,22.9,Normal,Normal,No,Low
+19,Male,South Chennai,Low,Student,Fried Rice,6,2435,10,Yes,Moderate,3,5,No,Yes,25.5,Elevated,Normal,No,Medium
+48,Male,South Chennai,High,Office,Pizza,4,3132,7,Yes,Low,7,5,No,No,22.9,Normal,Normal,No,Low
+20,Female,North Chennai,High,IT,Shawarma,2,2539,6,Yes,Low,10,5,No,No,19.5,Normal,Normal,No,Low
+36,Female,Central Chennai,Middle,Student,Samosa,0,3345,4,Yes,Moderate,2,8,Yes,No,15.5,Normal,Normal,No,Low
+25,Male,South Chennai,High,IT,Shawarma,7,2268,9,Yes,Low,8,5,No,Yes,25.1,Elevated,Normal,No,Medium
+30,Female,Central Chennai,Middle,Labor,Burger,2,2011,6,No,Low,7,5,No,No,24.1,Elevated,Normal,Yes,Medium
+47,Male,North Chennai,High,Office,Fried Rice,1,2935,9,No,Low,4,8,No,Yes,17.9,Normal,Normal,No,Low
+23,Male,South Chennai,Middle,Office,Pizza,0,2831,3,Yes,Moderate,2,6,Yes,No,17.6,Normal,Normal,No,Low
+20,Male,Central Chennai,Middle,Labor,Chips,3,2603,8,No,Moderate,5,4,No,Yes,15.4,Normal,Normal,No,Low
+30,Male,South Chennai,Low,Office,Shawarma,12,2276,10,No,Low,10,8,No,No,28.9,High,Pre-diabetic,Yes,High
+43,Male,North Chennai,High,Business,Pizza,7,2673,9,No,Moderate,3,8,No,Yes,19.7,Normal,Normal,No,Low
+17,Female,Central Chennai,Middle,IT,Fried Rice,12,2259,1,No,Low,4,5,No,No,27.1,High,Diabetic,Yes,High
+34,Female,North Chennai,Low,Student,Burger,2,2052,8,Yes,Low,3,5,No,No,19.0,Normal,Normal,No,Low
+50,Female,North Chennai,Low,Labor,Shawarma,13,3349,8,No,Low,3,4,Yes,No,28.5,High,Pre-diabetic,Yes,High
+33,Female,South Chennai,Middle,Business,Samosa,0,2551,4,No,High,11,5,No,No,17.4,Normal,Normal,No,Low
+40,Male,Central Chennai,Middle,Student,Pizza,3,3261,10,No,Low,12,7,No,No,19.7,Normal,Normal,No,Low
+17,Male,North Chennai,Middle,Student,Samosa,8,3577,0,Yes,Low,12,5,Yes,No,25.7,Elevated,Normal,No,Medium
+33,Male,North Chennai,High,Labor,Pizza,12,2780,6,Yes,Low,9,5,No,No,28.6,High,Diabetic,Yes,High
+34,Male,Central Chennai,Low,Business,Pizza,0,2653,9,Yes,Low,4,7,No,No,16.7,Normal,Normal,No,Low
+46,Female,North Chennai,Middle,Student,Fried Rice,11,3484,9,Yes,Moderate,8,4,Yes,No,28.2,High,Pre-diabetic,Yes,High
+21,Male,North Chennai,Low,Student,Fried Rice,13,2035,3,Yes,Low,9,7,No,No,32.0,High,Diabetic,Yes,High
+55,Male,Central Chennai,High,Business,Fried Rice,10,3129,8,No,Low,4,8,No,Yes,21.3,Normal,Normal,No,Low
+47,Female,Central Chennai,High,Office,Chips,1,2277,5,Yes,Moderate,3,7,No,No,17.9,Normal,Normal,No,Low
+54,Female,Central Chennai,Middle,Student,Pizza,8,2478,2,No,Low,9,6,No,Yes,25.3,Elevated,Normal,No,Medium
+53,Female,Central Chennai,Middle,IT,Shawarma,1,2843,5,Yes,Moderate,4,8,No,No,17.0,Normal,Normal,No,Low
+32,Female,South Chennai,Low,Business,Samosa,12,2015,9,No,Moderate,8,5,No,No,27.5,High,Diabetic,Yes,High
+54,Male,Central Chennai,Middle,Student,Fried Rice,2,2654,5,Yes,Low,2,8,Yes,No,17.5,Normal,Normal,No,Low
+15,Male,South Chennai,High,Labor,Fried Rice,6,1934,4,Yes,Moderate,7,4,No,Yes,20.3,Normal,Normal,No,Low
+25,Female,South Chennai,Middle,IT,Samosa,2,2704,1,No,Low,10,4,No,Yes,21.0,Normal,Normal,No,Low
+42,Male,South Chennai,Middle,Student,Samosa,8,2952,9,No,Moderate,4,7,No,No,24.7,Elevated,Normal,Yes,Medium
+39,Male,North Chennai,Middle,IT,Pizza,5,2209,9,No,Low,8,8,No,Yes,20.3,Normal,Normal,No,Low
+37,Male,South Chennai,High,IT,Fried Rice,2,3245,1,Yes,Low,7,5,Yes,No,23.6,Elevated,Normal,Yes,Medium
+45,Female,South Chennai,Low,Office,Samosa,8,3117,6,Yes,Moderate,9,4,No,No,25.6,Elevated,Normal,No,Medium
+44,Male,North Chennai,Low,IT,Chips,0,3069,1,No,High,4,5,No,No,17.4,Normal,Normal,No,Low
+56,Female,North Chennai,Middle,Office,Chips,9,3524,5,Yes,High,4,6,No,Yes,27.8,High,Diabetic,Yes,High
+49,Male,North Chennai,High,Business,Fried Rice,2,3379,4,No,Moderate,5,4,No,No,23.9,Elevated,Normal,Yes,Medium
+21,Male,Central Chennai,Low,Office,Samosa,0,1885,3,Yes,Low,4,7,No,Yes,14.5,Normal,Normal,No,Low
+30,Male,North Chennai,Low,Labor,Pizza,1,2355,6,Yes,Low,10,6,No,No,17.9,Normal,Normal,No,Low
+40,Female,North Chennai,Low,Student,Pizza,11,3198,7,Yes,Low,12,8,No,Yes,27.7,High,Diabetic,Yes,High
+16,Male,South Chennai,Low,Business,Pizza,7,3269,3,Yes,Moderate,5,5,No,No,22.3,Normal,Normal,No,Low
+15,Female,North Chennai,Middle,Business,Burger,6,2177,0,No,Low,7,4,No,Yes,25.3,Elevated,Normal,No,Medium
+26,Female,Central Chennai,Middle,Labor,Fried Rice,1,3213,0,No,High,9,6,Yes,No,17.2,Normal,Normal,No,Low
+19,Female,North Chennai,Middle,Office,Pizza,1,3480,0,Yes,Low,12,6,Yes,Yes,22.0,Normal,Normal,No,Low
+51,Male,Central Chennai,Middle,Student,Chips,8,2874,10,No,Low,9,4,No,No,27.0,High,Pre-diabetic,Yes,High
+46,Male,North Chennai,Middle,Office,Samosa,12,2041,0,Yes,Low,6,8,Yes,No,29.9,High,Pre-diabetic,Yes,High
+23,Male,North Chennai,High,IT,Shawarma,12,3117,4,Yes,High,6,8,No,Yes,25.9,Elevated,Normal,No,Medium
+55,Male,North Chennai,Middle,Office,Shawarma,5,2719,3,Yes,Moderate,7,7,Yes,No,21.0,Normal,Normal,No,Low
+49,Female,North Chennai,High,Business,Pizza,4,3386,8,No,Moderate,11,8,Yes,No,23.2,Elevated,Normal,No,Medium
+33,Female,Central Chennai,Middle,Student,Shawarma,9,2065,2,No,Low,8,7,No,Yes,27.0,High,Pre-diabetic,Yes,High
+30,Female,Central Chennai,Low,Office,Shawarma,5,2943,6,No,High,11,6,No,Yes,22.3,Normal,Normal,No,Low
+17,Male,South Chennai,Middle,Student,Burger,8,2511,10,No,Low,8,4,No,No,25.3,Elevated,Normal,No,Medium
+34,Female,Central Chennai,Low,Student,Chips,10,3071,7,No,High,5,8,No,Yes,24.7,Elevated,Normal,Yes,Medium
+38,Male,North Chennai,Middle,IT,Chips,6,1869,5,No,Moderate,7,7,No,Yes,22.4,Normal,Normal,No,Low
+47,Female,South Chennai,Low,IT,Burger,14,1856,9,No,Low,8,6,Yes,Yes,28.5,High,Diabetic,Yes,High
+38,Male,South Chennai,Low,Business,Burger,9,3205,0,No,Moderate,6,8,No,No,22.6,Normal,Normal,No,Low
+25,Male,South Chennai,High,Labor,Shawarma,9,1838,7,Yes,Moderate,6,5,No,No,27.8,High,Diabetic,Yes,High
+22,Female,North Chennai,Low,Student,Fried Rice,13,2600,9,Yes,Low,3,6,No,Yes,28.1,High,Diabetic,Yes,High
+50,Female,Central Chennai,High,Labor,Samosa,8,3266,2,Yes,High,8,8,No,No,26.7,Elevated,Normal,Yes,Medium
+52,Female,North Chennai,Low,Business,Samosa,3,2841,7,Yes,Low,7,6,No,No,21.5,Normal,Normal,No,Low
+54,Female,South Chennai,Middle,Student,Shawarma,1,2531,3,No,Low,12,4,Yes,Yes,20.7,Normal,Normal,No,Low
+34,Male,North Chennai,Middle,Student,Samosa,11,2624,7,Yes,Low,2,4,Yes,Yes,25.7,Elevated,Normal,No,Medium
+49,Female,North Chennai,Middle,Labor,Burger,7,2555,10,No,Low,5,4,No,No,21.7,Normal,Normal,No,Low
+39,Female,Central Chennai,Low,Office,Chips,3,2151,0,Yes,Moderate,4,5,No,No,19.1,Normal,Normal,No,Low
+49,Female,Central Chennai,Low,IT,Samosa,12,3121,2,Yes,Low,4,4,Yes,Yes,31.5,High,Pre-diabetic,Yes,High
+39,Male,South Chennai,Low,Office,Shawarma,8,2082,5,Yes,Moderate,8,5,No,No,27.1,High,Diabetic,Yes,High
+43,Male,North Chennai,Low,Labor,Fried Rice,14,3409,8,No,Low,12,4,Yes,No,30.7,High,Diabetic,Yes,High
+32,Female,North Chennai,Middle,IT,Shawarma,14,1909,1,Yes,High,11,6,No,Yes,30.1,High,Diabetic,Yes,High
+60,Male,Central Chennai,High,Office,Pizza,3,2816,10,Yes,Moderate,5,8,No,No,17.4,Normal,Normal,No,Low
+32,Female,North Chennai,High,IT,Shawarma,14,3003,0,No,High,9,8,No,No,26.9,Elevated,Normal,Yes,Medium
+16,Male,North Chennai,Middle,Student,Burger,7,2343,9,No,Low,12,4,No,No,25.7,Elevated,Normal,No,Medium
+49,Male,North Chennai,Middle,Office,Chips,8,3569,2,Yes,Low,10,8,No,No,28.3,High,Pre-diabetic,Yes,High
+30,Male,Central Chennai,Middle,IT,Chips,12,1824,3,Yes,Low,4,4,No,Yes,31.9,High,Diabetic,Yes,High
+55,Male,South Chennai,Low,IT,Samosa,8,2642,10,Yes,Moderate,6,4,Yes,No,26.4,Elevated,Normal,Yes,Medium
+50,Female,South Chennai,High,IT,Burger,9,2590,4,No,High,5,7,No,No,23.8,Elevated,Normal,No,Medium
+47,Female,North Chennai,Middle,Office,Pizza,3,2537,2,Yes,Low,11,7,Yes,No,17.9,Normal,Normal,No,Low
+18,Female,South Chennai,Middle,Business,Burger,0,1856,9,Yes,Low,7,7,No,Yes,19.4,Normal,Normal,No,Low
+47,Male,Central Chennai,Low,Office,Shawarma,14,1979,10,Yes,High,12,5,No,Yes,32.4,High,Pre-diabetic,Yes,High
+28,Female,Central Chennai,Middle,Labor,Burger,2,2031,1,Yes,Low,11,7,No,Yes,19.3,Normal,Normal,No,Low
+35,Female,South Chennai,Middle,Office,Burger,8,2142,1,No,Moderate,5,4,No,Yes,24.0,Elevated,Normal,Yes,Medium
+34,Female,South Chennai,High,IT,Pizza,3,2276,6,Yes,Moderate,9,6,Yes,Yes,21.9,Normal,Normal,No,Low
+22,Male,North Chennai,Middle,Student,Shawarma,4,2375,8,Yes,High,4,7,No,No,18.6,Normal,Normal,No,Low
+21,Male,South Chennai,Middle,Office,Fried Rice,6,2254,9,Yes,Low,12,7,No,Yes,24.2,Elevated,Normal,No,Medium
+17,Male,North Chennai,High,Office,Fried Rice,4,3055,1,Yes,Low,6,6,No,No,18.6,Normal,Normal,No,Low
+31,Female,North Chennai,Low,IT,Chips,3,2088,6,Yes,Moderate,2,4,Yes,Yes,24.4,Elevated,Normal,Yes,Medium
+47,Female,Central Chennai,Middle,Student,Samosa,14,3036,6,No,High,7,5,No,Yes,29.1,High,Pre-diabetic,Yes,High
+26,Female,Central Chennai,Low,Student,Burger,1,2057,10,No,Low,12,7,No,Yes,20.5,Normal,Normal,No,Low
+36,Male,Central Chennai,Middle,Labor,Chips,14,2329,6,No,Low,6,6,No,Yes,27.6,High,Pre-diabetic,Yes,High
+36,Male,Central Chennai,High,Office,Pizza,1,2486,2,No,Moderate,9,4,No,No,19.2,Normal,Normal,No,Low
+60,Female,South Chennai,Low,Student,Fried Rice,12,2728,6,No,High,10,8,No,Yes,30.2,High,Diabetic,Yes,High
+44,Male,Central Chennai,High,Student,Burger,12,2028,0,Yes,High,9,5,Yes,No,31.3,High,Pre-diabetic,Yes,High
+52,Male,South Chennai,Low,Business,Pizza,3,3049,9,No,High,9,6,Yes,No,22.2,Normal,Normal,No,Low
+52,Male,Central Chennai,High,Business,Samosa,9,2395,0,No,Low,4,6,No,No,24.8,Elevated,Normal,Yes,Medium
+59,Male,South Chennai,Middle,Student,Pizza,12,2234,4,No,Low,5,6,Yes,No,26.7,Elevated,Normal,Yes,Medium
+22,Female,North Chennai,High,Labor,Burger,9,2681,1,Yes,Moderate,12,7,No,Yes,24.2,Elevated,Normal,No,Medium
+41,Male,South Chennai,Low,Student,Samosa,12,2820,8,Yes,High,5,8,No,No,30.4,High,Diabetic,Yes,High
+41,Male,South Chennai,High,IT,Pizza,14,3581,6,No,Low,12,5,No,No,31.7,High,Diabetic,Yes,High
+48,Male,Central Chennai,Middle,Office,Samosa,8,2201,3,No,Low,6,4,Yes,Yes,25.8,Elevated,Normal,Yes,Medium
+35,Male,South Chennai,Low,Labor,Burger,7,2421,3,No,Moderate,10,4,No,Yes,27.4,High,Diabetic,Yes,High
+44,Female,North Chennai,High,IT,Burger,2,3589,1,Yes,Low,10,8,Yes,Yes,20.6,Normal,Normal,No,Low
+47,Female,North Chennai,Low,Labor,Samosa,14,1887,4,Yes,Low,11,6,No,No,30.7,High,Diabetic,Yes,High
+42,Male,Central Chennai,High,IT,Shawarma,13,2383,3,Yes,Moderate,2,6,No,No,29.8,High,Diabetic,Yes,High
+47,Male,North Chennai,Low,Office,Chips,8,3365,0,No,Moderate,9,6,No,Yes,24.0,Elevated,Normal,Yes,Medium
+19,Male,South Chennai,Middle,Office,Pizza,13,3507,7,Yes,Moderate,2,6,No,No,25.2,Elevated,Normal,No,Medium
+33,Male,North Chennai,Middle,Business,Pizza,4,2108,2,Yes,Low,3,6,Yes,No,23.2,Elevated,Normal,Yes,Medium
+18,Male,Central Chennai,Low,IT,Shawarma,10,2705,5,No,Moderate,8,8,No,No,25.1,Elevated,Normal,Yes,Medium
+49,Male,South Chennai,Low,Business,Shawarma,2,2142,3,Yes,Moderate,9,7,Yes,Yes,18.9,Normal,Normal,No,Low
+31,Female,Central Chennai,Low,IT,Shawarma,4,2235,8,No,Moderate,2,5,Yes,No,20.1,Normal,Normal,No,Low
+58,Male,South Chennai,Middle,Business,Fried Rice,12,1976,6,Yes,Moderate,4,6,No,No,26.6,Elevated,Normal,No,Medium
+42,Female,North Chennai,Low,Office,Fried Rice,9,1938,8,No,Low,8,7,No,No,27.8,High,Diabetic,Yes,High
+44,Female,Central Chennai,Middle,Labor,Samosa,12,1993,9,No,Low,10,4,No,No,30.3,High,Diabetic,Yes,High
+43,Male,Central Chennai,Low,Business,Fried Rice,3,3009,2,No,Low,9,8,No,No,19.5,Normal,Normal,No,Low
+60,Female,South Chennai,Low,IT,Burger,7,3041,0,No,Low,9,7,No,Yes,21.4,Normal,Normal,No,Low
+20,Female,Central Chennai,Middle,IT,Samosa,12,2987,4,Yes,Moderate,10,6,No,No,29.6,High,Pre-diabetic,Yes,High
+49,Female,South Chennai,Low,Office,Pizza,11,2984,2,Yes,High,11,6,No,No,23.4,Elevated,Normal,Yes,Medium
+55,Female,South Chennai,High,IT,Chips,4,2742,5,Yes,Moderate,4,6,Yes,No,21.1,Normal,Normal,No,Low
+51,Female,South Chennai,High,Student,Burger,9,2324,7,No,Moderate,9,7,No,Yes,28.5,High,Pre-diabetic,Yes,High
+38,Female,South Chennai,Middle,Labor,Pizza,11,3424,10,No,Low,2,6,Yes,Yes,26.6,Elevated,Normal,Yes,Medium
+43,Male,North Chennai,Middle,Business,Pizza,7,2865,3,Yes,Low,9,7,No,No,26.4,Elevated,Normal,No,Medium
+60,Female,South Chennai,High,Labor,Samosa,8,2714,4,No,Low,8,6,No,Yes,22.5,Normal,Normal,No,Low
+45,Female,Central Chennai,Low,Office,Shawarma,3,2009,4,Yes,Low,9,4,No,Yes,25.4,Elevated,Normal,Yes,Medium
+49,Female,North Chennai,Low,Business,Shawarma,6,2540,3,No,Low,2,4,No,Yes,24.8,Elevated,Normal,No,Medium
+47,Male,Central Chennai,Low,Business,Burger,1,2661,3,No,Moderate,7,5,Yes,No,19.8,Normal,Normal,No,Low
+35,Female,North Chennai,Middle,Student,Shawarma,5,3098,3,Yes,High,8,6,No,Yes,21.1,Normal,Normal,No,Low
+46,Male,South Chennai,Low,Office,Pizza,7,2753,3,Yes,Low,12,6,No,No,23.4,Elevated,Normal,No,Medium
+37,Female,North Chennai,Middle,IT,Shawarma,11,3102,3,Yes,Low,6,7,No,No,26.9,Elevated,Normal,Yes,Medium
+47,Male,North Chennai,High,Student,Fried Rice,6,3074,4,No,Moderate,6,7,No,Yes,24.9,Elevated,Normal,Yes,Medium
+17,Male,Central Chennai,High,Student,Shawarma,6,3133,1,Yes,Low,8,6,No,No,20.6,Normal,Normal,No,Low
+32,Female,Central Chennai,Middle,Labor,Pizza,7,3543,1,Yes,High,12,5,No,No,25.2,Elevated,Normal,No,Medium
+39,Female,South Chennai,Low,Labor,Samosa,6,2632,8,Yes,Moderate,4,6,No,No,23.9,Elevated,Normal,No,Medium
+56,Male,North Chennai,High,Labor,Burger,4,1939,1,Yes,High,7,7,Yes,No,22.8,Normal,Normal,No,Low
+45,Female,North Chennai,Middle,Student,Chips,6,2591,5,Yes,Low,8,6,Yes,No,24.7,Elevated,Normal,Yes,Medium
+17,Male,North Chennai,Low,IT,Shawarma,12,2345,1,No,Moderate,2,7,No,No,24.3,Elevated,Normal,No,Medium
+54,Male,South Chennai,Low,Business,Pizza,13,2816,4,Yes,Moderate,3,6,Yes,Yes,30.8,High,Pre-diabetic,Yes,High
+60,Male,South Chennai,High,Labor,Chips,9,3353,3,No,Moderate,5,8,No,No,24.8,Elevated,Normal,No,Medium
+38,Male,South Chennai,Middle,IT,Chips,2,1856,6,No,Low,9,7,No,No,17.3,Normal,Normal,No,Low
+46,Male,South Chennai,High,Office,Fried Rice,4,1911,6,Yes,Low,12,5,No,No,22.5,Normal,Normal,No,Low
+36,Female,South Chennai,High,Labor,Chips,6,1804,5,Yes,Moderate,11,8,No,No,19.3,Normal,Normal,No,Low
+37,Male,Central Chennai,Middle,Business,Samosa,14,3233,9,No,Moderate,7,6,Yes,Yes,31.4,High,Pre-diabetic,Yes,High
+16,Male,North Chennai,Middle,Office,Pizza,8,3237,4,No,High,2,7,No,No,23.2,Elevated,Normal,Yes,Medium
+41,Female,North Chennai,Middle,Office,Pizza,14,3005,0,Yes,Moderate,11,8,No,Yes,27.9,High,Diabetic,Yes,High
+56,Male,North Chennai,Low,Business,Shawarma,1,2836,2,Yes,Moderate,6,5,No,No,18.0,Normal,Normal,No,Low
+16,Female,North Chennai,Middle,Labor,Shawarma,3,3162,8,Yes,Low,8,7,Yes,Yes,18.8,Normal,Normal,No,Low
+40,Female,North Chennai,Middle,Student,Shawarma,11,3082,0,No,Moderate,7,8,No,No,25.6,Elevated,Normal,No,Medium
+31,Female,North Chennai,Middle,Business,Samosa,6,1889,4,Yes,Moderate,10,8,Yes,No,18.5,Normal,Normal,No,Low
+54,Male,North Chennai,High,Business,Chips,0,2415,1,Yes,High,9,8,No,No,14.1,Normal,Normal,No,Low
+47,Male,North Chennai,Middle,Business,Chips,12,2690,3,No,High,5,4,Yes,No,28.1,High,Pre-diabetic,Yes,High
+23,Male,Central Chennai,Middle,Office,Fried Rice,1,2497,10,No,Low,12,6,No,No,18.7,Normal,Normal,No,Low
+57,Female,North Chennai,Middle,IT,Samosa,8,3073,0,Yes,High,6,7,No,No,26.2,Elevated,Normal,No,Medium
+53,Male,Central Chennai,Middle,Student,Shawarma,12,3078,2,Yes,Low,8,7,Yes,No,27.0,High,Pre-diabetic,Yes,High
+43,Female,South Chennai,Middle,Labor,Burger,9,3411,9,No,Low,9,7,Yes,No,24.7,Elevated,Normal,Yes,Medium
+56,Male,North Chennai,Low,Labor,Fried Rice,6,2697,6,Yes,Moderate,6,8,No,No,21.2,Normal,Normal,No,Low
+40,Female,South Chennai,Middle,IT,Burger,11,2770,9,Yes,Low,10,6,Yes,No,27.7,High,Diabetic,Yes,High
+49,Male,South Chennai,Low,Business,Chips,9,2931,2,No,Moderate,11,5,No,Yes,27.0,High,Pre-diabetic,Yes,High
+39,Male,South Chennai,Middle,Student,Fried Rice,6,2467,3,Yes,Low,5,7,No,No,21.5,Normal,Normal,No,Low
+38,Male,Central Chennai,Middle,Labor,Fried Rice,5,2393,1,No,Low,5,6,No,Yes,22.8,Normal,Normal,No,Low
+27,Female,South Chennai,Middle,Labor,Pizza,2,2388,2,No,Moderate,9,6,No,No,24.4,Elevated,Normal,Yes,Medium
+21,Female,South Chennai,High,Business,Chips,9,2284,8,Yes,Moderate,2,4,Yes,Yes,23.6,Elevated,Normal,No,Medium
+50,Male,South Chennai,Middle,IT,Chips,2,2781,2,Yes,High,9,7,No,No,20.3,Normal,Normal,No,Low
+59,Male,North Chennai,Middle,Student,Samosa,1,2771,10,No,Moderate,6,8,Yes,Yes,17.8,Normal,Normal,No,Low
+34,Female,North Chennai,Middle,IT,Fried Rice,10,3081,4,No,Moderate,12,6,No,Yes,29.7,High,Diabetic,Yes,High
+15,Female,Central Chennai,Middle,IT,Chips,5,2438,1,No,Low,2,6,No,Yes,21.5,Normal,Normal,No,Low
+22,Female,Central Chennai,Low,Student,Fried Rice,3,2796,3,No,Low,5,5,No,Yes,18.7,Normal,Normal,No,Low
+60,Male,North Chennai,Low,Student,Samosa,4,2081,6,Yes,Low,3,4,Yes,No,18.7,Normal,Normal,No,Low
+30,Female,Central Chennai,Middle,Labor,Samosa,2,2785,6,No,Moderate,5,6,No,Yes,20.2,Normal,Normal,No,Low
+28,Male,North Chennai,Middle,Labor,Pizza,5,2911,2,Yes,Moderate,9,6,No,Yes,20.3,Normal,Normal,No,Low
+26,Female,South Chennai,Low,Student,Fried Rice,10,3027,4,Yes,Low,6,8,No,Yes,28.2,High,Pre-diabetic,Yes,High
+37,Male,South Chennai,Low,Office,Chips,11,1815,0,Yes,Moderate,2,8,No,No,27.0,High,Pre-diabetic,Yes,High
+29,Female,Central Chennai,Low,Labor,Chips,2,2974,9,Yes,Moderate,8,5,No,No,20.1,Normal,Normal,No,Low
+42,Female,North Chennai,High,Office,Fried Rice,13,2735,9,No,Low,2,5,Yes,Yes,26.0,Elevated,Normal,No,Medium
+48,Female,North Chennai,Low,Student,Fried Rice,14,2053,9,Yes,Low,10,5,No,No,32.5,High,Pre-diabetic,Yes,High
+16,Female,Central Chennai,Middle,Labor,Fried Rice,13,3011,10,Yes,High,4,8,No,No,31.3,High,Diabetic,Yes,High
+46,Female,North Chennai,Low,IT,Shawarma,7,2128,0,Yes,Moderate,4,8,No,Yes,21.8,Normal,Normal,No,Low
+37,Male,South Chennai,Middle,Student,Chips,8,2343,4,No,High,7,4,No,No,23.9,Elevated,Normal,No,Medium
+36,Female,Central Chennai,Low,Business,Samosa,3,2582,9,No,Low,11,7,Yes,Yes,20.6,Normal,Normal,No,Low
+39,Female,Central Chennai,Low,Office,Chips,14,2796,8,Yes,High,7,7,No,No,30.8,High,Diabetic,Yes,High
+36,Female,North Chennai,Middle,Student,Shawarma,8,3220,0,Yes,Low,12,4,No,Yes,25.3,Elevated,Normal,Yes,Medium
+36,Male,Central Chennai,Low,Student,Fried Rice,11,3340,0,Yes,Low,12,7,Yes,No,30.0,High,Pre-diabetic,Yes,High
+56,Female,North Chennai,Low,Labor,Pizza,6,3282,3,No,High,7,8,No,Yes,26.2,Elevated,Normal,No,Medium
+20,Male,North Chennai,Low,Labor,Fried Rice,2,3153,3,No,Low,2,7,No,No,18.8,Normal,Normal,No,Low
+29,Female,North Chennai,Low,Labor,Fried Rice,6,2644,1,Yes,Moderate,6,8,No,No,21.6,Normal,Normal,No,Low
+57,Female,North Chennai,Low,Business,Shawarma,13,2992,8,No,Low,7,4,No,Yes,30.8,High,Diabetic,Yes,High
+51,Male,North Chennai,Low,Labor,Chips,0,3516,8,Yes,Moderate,9,5,No,No,20.7,Normal,Normal,No,Low
+47,Female,Central Chennai,High,Student,Fried Rice,2,2165,1,No,High,2,4,Yes,Yes,19.3,Normal,Normal,No,Low
+22,Male,South Chennai,Middle,Labor,Chips,5,3001,8,Yes,Low,6,7,No,No,22.6,Normal,Normal,No,Low
+58,Male,South Chennai,Middle,IT,Burger,3,2454,5,Yes,Moderate,4,8,No,Yes,20.5,Normal,Normal,No,Low
+58,Female,Central Chennai,Low,Labor,Samosa,6,3185,7,Yes,Low,3,7,No,Yes,20.1,Normal,Normal,No,Low
+19,Male,Central Chennai,High,Business,Chips,13,2559,9,Yes,Moderate,12,7,No,No,30.9,High,Diabetic,Yes,High
+53,Female,South Chennai,Middle,IT,Pizza,2,2438,3,No,Low,9,5,No,No,17.4,Normal,Normal,No,Low
+18,Female,South Chennai,Low,Student,Samosa,0,3598,1,Yes,Low,8,7,Yes,No,16.2,Normal,Normal,No,Low
+20,Male,South Chennai,Middle,Student,Pizza,8,2863,1,No,Low,11,5,Yes,Yes,28.2,High,Pre-diabetic,Yes,High
+59,Male,South Chennai,Low,Office,Fried Rice,14,2723,8,No,Low,8,8,No,Yes,31.5,High,Pre-diabetic,Yes,High
+46,Male,South Chennai,Low,IT,Samosa,5,2215,0,Yes,High,6,8,No,No,20.8,Normal,Normal,No,Low
+44,Male,North Chennai,Middle,Office,Chips,7,3178,6,Yes,Low,10,5,No,No,28.2,High,Pre-diabetic,Yes,High
+49,Female,Central Chennai,High,IT,Samosa,2,2054,10,Yes,Low,6,4,No,Yes,17.2,Normal,Normal,No,Low
+54,Female,North Chennai,Middle,IT,Fried Rice,7,2966,2,No,Low,3,8,No,Yes,22.1,Normal,Normal,No,Low
+30,Male,South Chennai,Middle,Business,Shawarma,1,3575,2,Yes,Low,4,4,No,Yes,19.1,Normal,Normal,No,Low
+27,Female,South Chennai,High,Office,Pizza,11,3563,1,Yes,Moderate,5,8,No,Yes,20.9,Normal,Normal,No,Low
+56,Female,South Chennai,Low,Business,Fried Rice,3,2509,9,Yes,High,6,8,No,Yes,19.2,Normal,Normal,No,Low
+44,Female,North Chennai,Low,IT,Shawarma,2,2376,5,No,Low,4,6,No,Yes,16.6,Normal,Normal,No,Low
+33,Female,North Chennai,Middle,Student,Samosa,9,2699,9,Yes,High,8,7,No,No,23.4,Elevated,Normal,No,Medium
+31,Male,South Chennai,Middle,IT,Samosa,0,1810,1,Yes,Moderate,6,7,Yes,No,16.6,Normal,Normal,No,Low
+33,Male,North Chennai,Middle,Business,Fried Rice,14,3443,9,Yes,Low,6,4,No,Yes,26.9,Elevated,Normal,No,Medium
+42,Female,North Chennai,High,Office,Chips,12,1825,3,Yes,Moderate,7,7,No,Yes,26.5,Elevated,Normal,No,Medium
+40,Male,South Chennai,Middle,Office,Samosa,12,2756,9,No,Moderate,8,4,Yes,Yes,25.6,Elevated,Normal,Yes,Medium
+51,Male,North Chennai,Middle,Business,Chips,6,2220,8,Yes,Moderate,11,8,Yes,No,23.4,Elevated,Normal,No,Medium
+40,Male,Central Chennai,Low,Office,Chips,10,3486,8,No,High,11,6,Yes,No,27.6,High,Diabetic,Yes,High
+37,Female,Central Chennai,High,Labor,Chips,9,3044,5,No,Low,9,6,No,No,25.4,Elevated,Normal,Yes,Medium
+23,Female,Central Chennai,High,Student,Burger,1,2295,3,No,High,10,8,Yes,No,20.5,Normal,Normal,No,Low
+26,Female,Central Chennai,High,Student,Shawarma,3,3060,6,No,Moderate,12,5,Yes,No,21.0,Normal,Normal,No,Low
+15,Male,South Chennai,Low,Student,Shawarma,8,2036,0,Yes,Moderate,5,5,No,Yes,24.7,Elevated,Normal,Yes,Medium
+15,Female,South Chennai,Middle,Office,Samosa,5,2808,3,Yes,Moderate,6,7,No,Yes,19.8,Normal,Normal,No,Low
+48,Female,South Chennai,Low,Office,Samosa,7,2018,4,No,Low,6,4,Yes,No,19.7,Normal,Normal,No,Low
+46,Male,Central Chennai,Low,IT,Chips,1,3310,7,Yes,High,9,6,No,Yes,18.6,Normal,Normal,No,Low
+39,Female,Central Chennai,Low,IT,Burger,6,2260,1,No,Moderate,10,7,No,No,22.7,Normal,Normal,No,Low
+54,Female,North Chennai,Middle,Student,Chips,5,2462,4,Yes,Low,8,8,No,No,25.1,Elevated,Normal,No,Medium
+59,Male,North Chennai,Middle,Labor,Burger,12,2434,5,No,Low,6,6,No,No,29.5,High,Pre-diabetic,Yes,High
+15,Male,Central Chennai,Low,IT,Chips,13,2967,4,No,Moderate,4,4,Yes,Yes,28.5,High,Diabetic,Yes,High
+30,Male,Central Chennai,Middle,IT,Pizza,8,2789,8,Yes,Low,2,4,No,No,24.7,Elevated,Normal,Yes,Medium
+53,Female,Central Chennai,Middle,Office,Pizza,6,1988,9,Yes,Low,12,5,No,No,26.1,Elevated,Normal,Yes,Medium
+19,Female,Central Chennai,Middle,Labor,Fried Rice,0,2054,0,No,Moderate,10,7,Yes,No,18.9,Normal,Normal,No,Low
+36,Female,North Chennai,Low,Student,Chips,13,1867,2,No,Low,6,8,No,No,31.8,High,Diabetic,Yes,High
+43,Male,Central Chennai,Middle,IT,Samosa,7,2415,1,Yes,Low,10,6,No,No,22.9,Normal,Normal,No,Low
+17,Male,North Chennai,Middle,Labor,Shawarma,10,2135,2,No,Low,11,4,No,Yes,30.0,High,Diabetic,Yes,High
+26,Female,Central Chennai,Low,Labor,Fried Rice,9,2470,9,Yes,Low,5,6,No,No,24.5,Elevated,Normal,No,Medium
+40,Female,Central Chennai,Low,Student,Samosa,14,2620,8,Yes,Moderate,6,8,No,Yes,29.8,High,Pre-diabetic,Yes,High
+30,Male,Central Chennai,Middle,Labor,Pizza,2,2673,8,No,Moderate,5,6,No,Yes,17.9,Normal,Normal,No,Low
+51,Male,North Chennai,High,Labor,Chips,13,3232,9,No,Low,3,7,No,No,27.9,High,Diabetic,Yes,High
+36,Male,North Chennai,Middle,Labor,Fried Rice,1,2099,1,No,Low,2,5,No,No,18.2,Normal,Normal,No,Low
+43,Male,South Chennai,Middle,IT,Chips,11,3425,2,No,Moderate,9,6,No,Yes,29.1,High,Pre-diabetic,Yes,High
+28,Female,Central Chennai,Middle,Student,Pizza,2,2156,3,Yes,Low,5,5,No,Yes,19.4,Normal,Normal,No,Low
+42,Male,South Chennai,Middle,Labor,Fried Rice,10,2055,8,No,Low,6,8,No,Yes,20.8,Normal,Normal,No,Low
+19,Female,South Chennai,Low,Labor,Pizza,5,2807,2,Yes,Low,7,5,No,No,22.2,Normal,Normal,No,Low
+44,Female,North Chennai,Middle,IT,Burger,12,2152,6,Yes,High,9,6,No,Yes,31.7,High,Pre-diabetic,Yes,High
+60,Female,North Chennai,High,Student,Pizza,13,3555,2,Yes,Moderate,12,6,No,Yes,30.1,High,Pre-diabetic,Yes,High
+19,Male,South Chennai,Middle,Office,Chips,2,3344,6,Yes,Moderate,9,4,No,Yes,23.4,Elevated,Normal,Yes,Medium
+26,Male,Central Chennai,High,IT,Shawarma,9,2323,6,Yes,Moderate,8,6,Yes,No,25.7,Elevated,Normal,No,Medium
+30,Male,North Chennai,Middle,Student,Pizza,4,2749,8,Yes,Moderate,5,5,No,No,18.0,Normal,Normal,No,Low
+40,Male,Central Chennai,Low,Labor,Samosa,5,2555,1,Yes,Moderate,7,4,Yes,Yes,21.8,Normal,Normal,No,Low
+40,Female,Central Chennai,High,Student,Shawarma,7,3517,5,Yes,Moderate,5,6,Yes,No,22.4,Normal,Normal,No,Low
+35,Male,South Chennai,Low,Student,Burger,6,2083,8,No,Low,8,6,Yes,Yes,22.7,Normal,Normal,No,Low
+53,Male,South Chennai,Middle,Student,Fried Rice,13,3135,1,Yes,Moderate,12,8,No,No,27.3,High,Pre-diabetic,Yes,High
+50,Female,South Chennai,Low,Office,Fried Rice,10,1898,1,Yes,Moderate,2,4,No,No,26.2,Elevated,Normal,Yes,Medium
+47,Male,South Chennai,Low,Student,Shawarma,7,1996,4,No,Moderate,6,8,No,Yes,22.4,Normal,Normal,No,Low
+44,Female,North Chennai,Middle,Office,Fried Rice,2,2281,9,No,Low,11,8,No,Yes,22.2,Normal,Normal,No,Low
+51,Female,North Chennai,Low,Labor,Pizza,3,2677,9,No,Low,11,8,No,No,18.1,Normal,Normal,No,Low
+37,Female,South Chennai,Middle,Office,Shawarma,5,3049,9,Yes,Moderate,5,7,No,Yes,21.9,Normal,Normal,No,Low
+24,Female,North Chennai,Middle,Labor,Chips,10,2414,7,No,Moderate,12,8,No,No,27.8,High,Pre-diabetic,Yes,High
+19,Female,South Chennai,Low,Labor,Pizza,6,2417,10,Yes,High,8,5,No,Yes,25.0,Elevated,Normal,No,Medium
+50,Female,Central Chennai,Low,Office,Pizza,8,3188,8,Yes,Low,10,6,No,Yes,24.7,Elevated,Normal,No,Medium
+48,Female,Central Chennai,Middle,IT,Pizza,12,2167,1,Yes,Moderate,6,7,No,No,28.3,High,Pre-diabetic,Yes,High
+45,Female,Central Chennai,Low,Business,Chips,0,2369,4,No,Moderate,5,8,No,No,17.3,Normal,Normal,No,Low
+24,Male,South Chennai,Middle,Student,Burger,12,2389,6,Yes,High,10,6,No,No,25.7,Elevated,Normal,No,Medium
+33,Male,Central Chennai,Middle,Business,Samosa,14,2898,5,Yes,Moderate,6,4,No,Yes,29.9,High,Diabetic,Yes,High
+46,Male,North Chennai,High,Student,Fried Rice,7,2865,5,Yes,Moderate,10,4,Yes,No,25.0,Elevated,Normal,Yes,Medium
+15,Male,Central Chennai,Middle,Student,Shawarma,7,2221,6,No,Moderate,9,6,No,No,24.5,Elevated,Normal,Yes,Medium
+19,Female,Central Chennai,Middle,Labor,Burger,5,2635,2,No,Moderate,5,5,No,No,22.1,Normal,Normal,No,Low
+59,Male,Central Chennai,Middle,Student,Shawarma,3,3004,2,Yes,High,12,6,Yes,No,22.2,Normal,Normal,No,Low
+18,Female,North Chennai,Low,Student,Fried Rice,2,2344,9,No,Low,12,6,No,Yes,24.3,Elevated,Normal,Yes,Medium
+30,Male,South Chennai,Low,Office,Chips,10,1870,8,Yes,Low,8,7,Yes,No,25.3,Elevated,Normal,No,Medium
+38,Male,North Chennai,Middle,Business,Pizza,2,3391,7,No,High,6,4,No,No,20.6,Normal,Normal,No,Low
+30,Male,South Chennai,Middle,Office,Pizza,5,2928,4,Yes,Moderate,11,4,No,Yes,26.1,Elevated,Normal,Yes,Medium
+16,Female,South Chennai,Middle,Student,Chips,12,3023,5,No,Moderate,5,8,No,No,23.8,Elevated,Normal,No,Medium
+42,Male,Central Chennai,High,Labor,Burger,7,2924,10,Yes,Moderate,6,6,No,Yes,24.2,Elevated,Normal,Yes,Medium
+46,Female,South Chennai,High,Office,Burger,6,2567,9,No,Low,6,6,Yes,Yes,19.4,Normal,Normal,No,Low
+41,Female,North Chennai,High,Office,Shawarma,10,2106,0,Yes,Moderate,12,5,No,No,32.3,High,Pre-diabetic,Yes,High
+34,Male,North Chennai,Middle,IT,Chips,0,3409,9,Yes,Moderate,10,4,Yes,Yes,19.8,Normal,Normal,No,Low
+38,Male,South Chennai,Low,Student,Burger,10,3506,0,Yes,Low,10,5,No,Yes,28.3,High,Pre-diabetic,Yes,High
+26,Male,Central Chennai,Middle,Labor,Chips,5,2176,3,Yes,Low,7,7,No,No,18.1,Normal,Normal,No,Low
+49,Female,Central Chennai,Middle,Office,Fried Rice,6,2454,1,Yes,High,5,8,No,No,21.0,Normal,Normal,No,Low
+47,Male,North Chennai,Middle,Office,Pizza,11,2477,10,No,Low,3,5,No,No,26.0,Elevated,Normal,Yes,Medium
+47,Female,Central Chennai,Middle,Labor,Pizza,6,2198,6,Yes,High,4,4,No,No,26.5,Elevated,Normal,No,Medium
+57,Female,South Chennai,Middle,Student,Pizza,8,3596,1,No,Low,3,7,No,Yes,25.2,Elevated,Normal,Yes,Medium
+51,Male,South Chennai,Middle,IT,Chips,10,2020,9,No,Moderate,6,6,No,No,23.1,Elevated,Normal,Yes,Medium
+26,Male,North Chennai,Low,Office,Chips,10,3418,1,No,High,7,7,Yes,No,27.2,High,Pre-diabetic,Yes,High
+17,Female,South Chennai,Middle,IT,Shawarma,9,1981,4,No,Moderate,12,5,No,Yes,24.0,Elevated,Normal,Yes,Medium
+15,Female,North Chennai,Low,Business,Pizza,4,2106,3,No,Low,6,4,Yes,No,18.3,Normal,Normal,No,Low
+47,Female,South Chennai,High,Student,Shawarma,0,2321,7,Yes,Moderate,3,5,Yes,Yes,18.0,Normal,Normal,No,Low
+54,Male,North Chennai,Low,Business,Pizza,1,3219,3,No,Low,6,6,Yes,Yes,19.8,Normal,Normal,No,Low
+24,Female,Central Chennai,Low,Business,Shawarma,14,2813,5,Yes,Low,10,6,No,No,31.7,High,Diabetic,Yes,High
+57,Male,South Chennai,Low,Business,Shawarma,3,1803,4,No,High,5,4,No,No,24.3,Elevated,Normal,Yes,Medium
+58,Female,South Chennai,Middle,Student,Fried Rice,4,2662,10,No,Moderate,11,8,No,Yes,22.1,Normal,Normal,No,Low
+43,Female,North Chennai,Middle,Student,Shawarma,8,2647,1,Yes,Moderate,3,7,No,Yes,24.0,Elevated,Normal,Yes,Medium
+27,Male,North Chennai,Low,Labor,Chips,10,2603,10,Yes,Low,4,7,Yes,No,23.3,Elevated,Normal,No,Medium
+26,Female,South Chennai,Low,IT,Shawarma,14,3104,7,Yes,Low,4,6,No,Yes,31.3,High,Diabetic,Yes,High
+45,Male,North Chennai,Middle,IT,Pizza,0,2014,1,No,Low,10,5,No,Yes,15.2,Normal,Normal,No,Low
+60,Male,South Chennai,Low,Labor,Shawarma,2,2771,8,No,Moderate,5,5,Yes,No,23.3,Elevated,Normal,Yes,Medium
+16,Female,Central Chennai,Middle,Labor,Burger,4,3433,8,Yes,Moderate,2,8,No,No,21.3,Normal,Normal,No,Low
+49,Male,North Chennai,Middle,Business,Samosa,2,3243,2,No,Moderate,2,5,No,No,24.3,Elevated,Normal,No,Medium
+37,Male,South Chennai,Middle,Labor,Pizza,3,1900,3,No,High,8,7,No,No,21.0,Normal,Normal,No,Low
+31,Female,Central Chennai,Low,Office,Burger,14,2762,7,Yes,Low,8,5,No,No,32.5,High,Diabetic,Yes,High
+40,Male,Central Chennai,High,IT,Pizza,13,3344,8,Yes,Low,3,8,No,No,27.3,High,Diabetic,Yes,High
+22,Male,South Chennai,Middle,Labor,Chips,2,2372,2,No,Low,10,7,No,Yes,19.6,Normal,Normal,No,Low
+43,Male,North Chennai,Middle,Office,Samosa,3,3132,4,No,Low,10,5,Yes,No,19.1,Normal,Normal,No,Low
+40,Female,South Chennai,Low,Office,Samosa,13,2457,10,No,Low,6,7,No,No,25.9,Elevated,Normal,No,Medium
+24,Male,Central Chennai,Middle,Office,Chips,14,2738,7,Yes,High,4,6,Yes,Yes,30.0,High,Diabetic,Yes,High
+40,Female,South Chennai,Low,Office,Samosa,12,3333,2,Yes,Low,4,6,No,Yes,27.7,High,Pre-diabetic,Yes,High
+48,Female,North Chennai,Middle,Business,Chips,12,2886,6,Yes,High,4,6,No,No,25.6,Elevated,Normal,No,Medium
+55,Male,Central Chennai,High,Office,Burger,14,3456,10,Yes,Low,7,5,No,Yes,28.7,High,Diabetic,Yes,High
+21,Male,South Chennai,Middle,Business,Fried Rice,14,2025,7,Yes,High,5,8,No,Yes,29.3,High,Pre-diabetic,Yes,High
+18,Male,North Chennai,Low,Business,Pizza,0,1904,9,No,Moderate,9,7,No,No,15.5,Normal,Normal,No,Low
+59,Female,Central Chennai,Low,Office,Chips,11,2571,10,Yes,High,12,4,No,No,29.8,High,Pre-diabetic,Yes,High
+25,Male,North Chennai,Middle,IT,Pizza,7,3248,2,No,Low,12,6,No,No,22.8,Normal,Normal,No,Low
+43,Male,Central Chennai,Low,Office,Burger,3,3078,1,Yes,Moderate,12,6,No,Yes,21.8,Normal,Normal,No,Low
+50,Male,South Chennai,Low,Office,Fried Rice,6,2228,9,No,High,6,4,No,Yes,21.1,Normal,Normal,No,Low
+39,Male,North Chennai,Middle,Office,Burger,1,2233,6,Yes,Low,2,4,Yes,No,15.8,Normal,Normal,No,Low
+35,Male,Central Chennai,Middle,IT,Samosa,1,3030,8,Yes,Low,10,5,No,Yes,14.7,Normal,Normal,No,Low
+50,Female,North Chennai,Low,Student,Pizza,5,2851,0,Yes,Low,2,7,No,No,20.5,Normal,Normal,No,Low
+24,Female,North Chennai,High,Student,Fried Rice,13,2481,2,No,High,7,6,Yes,Yes,32.2,High,Pre-diabetic,Yes,High
+51,Male,South Chennai,Low,Business,Samosa,1,3159,4,No,Moderate,2,8,No,No,19.7,Normal,Normal,No,Low
+23,Male,North Chennai,High,Business,Fried Rice,14,2387,2,Yes,Moderate,4,5,No,No,30.5,High,Diabetic,Yes,High
+38,Male,Central Chennai,Low,IT,Samosa,14,3451,0,Yes,Low,11,5,No,Yes,27.3,High,Pre-diabetic,Yes,High
+49,Male,Central Chennai,High,Labor,Burger,5,2892,6,No,Low,6,8,No,No,23.0,Elevated,Normal,No,Medium
+49,Female,Central Chennai,Middle,Student,Chips,10,2665,6,Yes,High,11,8,No,Yes,27.3,High,Pre-diabetic,Yes,High
+50,Male,Central Chennai,High,Business,Pizza,14,2545,9,Yes,Low,8,8,No,Yes,29.0,High,Diabetic,Yes,High
+32,Female,South Chennai,High,Student,Shawarma,1,3336,7,No,Moderate,11,4,No,No,22.3,Normal,Normal,No,Low
+53,Female,North Chennai,Low,IT,Shawarma,3,2990,4,No,High,9,6,Yes,Yes,21.9,Normal,Normal,No,Low
+46,Male,South Chennai,High,IT,Burger,6,2663,9,Yes,Low,10,4,Yes,No,28.1,High,Pre-diabetic,Yes,High
+38,Female,North Chennai,Middle,Labor,Pizza,7,3553,4,Yes,Moderate,7,6,No,Yes,21.1,Normal,Normal,No,Low
+37,Female,North Chennai,Middle,Labor,Pizza,14,2167,4,No,Low,12,4,No,Yes,29.1,High,Diabetic,Yes,High
+46,Female,North Chennai,Low,IT,Burger,2,2050,0,Yes,Moderate,10,7,Yes,Yes,17.4,Normal,Normal,No,Low
+51,Female,South Chennai,Middle,Business,Pizza,13,2658,9,Yes,Low,9,6,No,No,29.1,High,Diabetic,Yes,High
+26,Male,North Chennai,Low,Student,Chips,14,2655,4,No,Moderate,10,5,Yes,No,34.3,High,Pre-diabetic,Yes,High
+27,Male,South Chennai,Middle,Office,Burger,12,3509,5,No,Low,11,6,No,Yes,28.0,High,Pre-diabetic,Yes,High
+37,Female,Central Chennai,Middle,Labor,Chips,8,2993,0,Yes,Moderate,5,6,Yes,Yes,23.2,Elevated,Normal,No,Medium
+39,Male,Central Chennai,Middle,Office,Pizza,1,3581,10,No,Moderate,10,6,Yes,No,19.9,Normal,Normal,No,Low
+49,Male,North Chennai,High,Business,Burger,7,2913,6,No,Low,8,7,Yes,No,25.5,Elevated,Normal,No,Medium
+55,Male,South Chennai,Middle,Labor,Pizza,7,2360,0,Yes,Moderate,6,4,No,No,19.8,Normal,Normal,No,Low
+44,Male,Central Chennai,Low,Office,Burger,12,3269,10,No,Low,6,5,No,No,30.6,High,Diabetic,Yes,High
+31,Male,South Chennai,Low,Business,Pizza,13,2093,1,Yes,Moderate,2,4,Yes,No,27.6,High,Pre-diabetic,Yes,High
+34,Female,South Chennai,Low,Student,Chips,3,2718,1,Yes,Low,3,4,No,Yes,19.9,Normal,Normal,No,Low
+39,Male,North Chennai,Low,Business,Chips,0,2973,4,No,Moderate,11,8,Yes,Yes,20.6,Normal,Normal,No,Low
+36,Male,Central Chennai,Low,Labor,Pizza,12,2955,9,Yes,Low,4,7,No,Yes,27.1,High,Diabetic,Yes,High
+27,Male,North Chennai,Low,IT,Burger,0,2232,6,Yes,Low,9,8,No,No,14.3,Normal,Normal,No,Low
+33,Male,North Chennai,High,Student,Shawarma,1,1858,0,Yes,Low,7,7,No,No,15.3,Normal,Normal,No,Low
+50,Female,Central Chennai,Middle,Office,Chips,13,2768,9,Yes,Moderate,11,4,No,No,30.6,High,Diabetic,Yes,High
+26,Female,Central Chennai,Low,Labor,Chips,14,2635,0,No,Low,12,4,Yes,Yes,31.1,High,Pre-diabetic,Yes,High
+55,Female,South Chennai,Middle,IT,Samosa,11,1998,0,No,High,6,7,No,No,27.1,High,Diabetic,Yes,High
+33,Female,Central Chennai,Low,Business,Shawarma,13,2014,5,No,High,2,4,No,No,28.1,High,Diabetic,Yes,High
+26,Male,South Chennai,Middle,IT,Pizza,8,2697,1,Yes,Low,12,4,No,No,28.9,High,Diabetic,Yes,High
+23,Female,South Chennai,Middle,Labor,Burger,12,3384,0,Yes,Moderate,10,5,Yes,Yes,29.3,High,Pre-diabetic,Yes,High
+21,Male,South Chennai,Middle,Labor,Samosa,1,2271,5,Yes,Low,4,8,No,No,13.8,Normal,Normal,No,Low
+42,Male,Central Chennai,Middle,IT,Pizza,1,3567,1,Yes,Low,4,8,No,Yes,18.9,Normal,Normal,No,Low
+28,Male,North Chennai,High,Business,Fried Rice,5,2046,5,Yes,Moderate,3,8,No,No,24.5,Elevated,Normal,Yes,Medium
+45,Male,South Chennai,High,IT,Chips,6,2181,9,No,Moderate,5,6,Yes,No,22.9,Normal,Normal,No,Low
+33,Male,North Chennai,Middle,Labor,Fried Rice,12,2790,7,No,Moderate,3,5,No,Yes,28.4,High,Diabetic,Yes,High
+30,Female,North Chennai,Middle,Labor,Chips,6,3062,1,No,Low,10,8,No,No,21.4,Normal,Normal,No,Low
+19,Female,Central Chennai,Middle,Office,Chips,14,2726,10,Yes,Low,11,8,No,Yes,29.9,High,Diabetic,Yes,High
+49,Female,North Chennai,Low,Office,Fried Rice,12,3190,8,No,Low,8,5,Yes,No,29.9,High,Diabetic,Yes,High
+26,Female,North Chennai,Middle,Student,Fried Rice,8,2991,7,Yes,Moderate,9,4,No,Yes,28.1,High,Pre-diabetic,Yes,High
+39,Male,Central Chennai,Low,Labor,Pizza,5,2359,9,Yes,Moderate,4,8,No,No,21.8,Normal,Normal,No,Low
+35,Female,South Chennai,Middle,Office,Samosa,13,2874,0,No,Moderate,7,4,No,No,33.5,High,Pre-diabetic,Yes,High
+50,Male,North Chennai,Middle,IT,Samosa,7,3433,6,No,Low,11,8,Yes,Yes,24.3,Elevated,Normal,Yes,Medium
+37,Female,Central Chennai,Low,Business,Fried Rice,10,3551,9,Yes,Low,7,7,Yes,No,24.1,Elevated,Normal,Yes,Medium
+30,Male,North Chennai,High,IT,Pizza,5,2488,5,Yes,Low,2,6,No,No,18.9,Normal,Normal,No,Low
+53,Male,North Chennai,High,Business,Samosa,1,2179,5,Yes,Low,7,8,No,Yes,20.4,Normal,Normal,No,Low
+59,Female,South Chennai,Middle,Office,Pizza,0,2273,5,No,Low,4,7,No,No,18.7,Normal,Normal,No,Low
+56,Male,North Chennai,Middle,Student,Pizza,4,2903,5,Yes,High,12,5,Yes,No,19.2,Normal,Normal,No,Low
+53,Male,Central Chennai,High,IT,Chips,13,2496,9,No,High,4,7,No,No,28.0,High,Pre-diabetic,Yes,High
+28,Female,North Chennai,Low,IT,Samosa,8,3190,6,Yes,Moderate,4,5,No,No,24.2,Elevated,Normal,Yes,Medium
+45,Male,South Chennai,Middle,IT,Samosa,7,3284,2,Yes,Moderate,11,8,No,No,22.6,Normal,Normal,No,Low
+19,Female,South Chennai,Low,Business,Chips,13,2710,5,Yes,Low,12,5,No,No,27.8,High,Diabetic,Yes,High
+49,Female,Central Chennai,Middle,Office,Fried Rice,12,3362,2,Yes,High,12,7,No,No,27.6,High,Pre-diabetic,Yes,High
+37,Female,South Chennai,Low,IT,Chips,3,3275,6,Yes,Low,11,6,No,No,19.2,Normal,Normal,No,Low
+43,Male,North Chennai,High,IT,Samosa,4,3287,6,No,High,12,4,No,Yes,20.0,Normal,Normal,No,Low
+57,Male,South Chennai,High,Student,Samosa,12,2759,7,No,Moderate,9,4,Yes,No,31.1,High,Pre-diabetic,Yes,High
+25,Male,Central Chennai,Low,Student,Fried Rice,4,2277,1,No,Low,6,6,Yes,No,21.6,Normal,Normal,No,Low
+32,Female,South Chennai,Middle,Office,Chips,5,2803,8,No,High,5,4,No,No,21.4,Normal,Normal,No,Low
+26,Male,South Chennai,High,Office,Burger,2,2725,4,No,Low,10,8,No,No,15.3,Normal,Normal,No,Low
+23,Female,South Chennai,Middle,Labor,Burger,4,3243,8,No,Moderate,10,8,Yes,Yes,20.6,Normal,Normal,No,Low
+24,Female,Central Chennai,High,Student,Fried Rice,1,2506,9,No,Moderate,2,7,Yes,No,18.2,Normal,Normal,No,Low
+58,Male,South Chennai,Middle,Labor,Chips,9,3037,4,Yes,Low,3,7,No,No,23.1,Elevated,Normal,No,Medium
+31,Female,South Chennai,Middle,Business,Chips,0,3192,6,Yes,Low,9,5,No,No,16.0,Normal,Normal,No,Low
+52,Male,North Chennai,Low,Labor,Pizza,10,2653,10,Yes,Moderate,6,7,No,Yes,25.9,Elevated,Normal,No,Medium
+21,Male,Central Chennai,Low,IT,Samosa,0,2937,8,Yes,Moderate,8,8,No,Yes,17.9,Normal,Normal,No,Low
+60,Male,South Chennai,Middle,Labor,Shawarma,9,2816,3,Yes,Low,2,7,No,No,20.4,Normal,Normal,No,Low
+27,Male,Central Chennai,Middle,Office,Fried Rice,6,2553,1,No,High,11,4,No,No,27.1,High,Pre-diabetic,Yes,High
+54,Male,South Chennai,Middle,Business,Shawarma,1,2302,8,Yes,Low,6,5,Yes,Yes,16.1,Normal,Normal,No,Low
+56,Female,South Chennai,Middle,IT,Shawarma,3,3459,1,Yes,Low,12,5,No,Yes,20.8,Normal,Normal,No,Low
+23,Female,South Chennai,Middle,Labor,Fried Rice,4,2616,2,Yes,Low,4,8,No,Yes,22.4,Normal,Normal,No,Low
+41,Female,North Chennai,High,Business,Chips,6,2387,9,Yes,Low,11,7,Yes,Yes,23.8,Elevated,Normal,No,Medium
+16,Male,North Chennai,High,Business,Fried Rice,1,3134,1,Yes,Low,3,4,No,Yes,20.5,Normal,Normal,No,Low
+19,Male,North Chennai,Middle,IT,Shawarma,13,3292,2,Yes,High,3,7,No,No,31.3,High,Pre-diabetic,Yes,High
+43,Male,Central Chennai,High,Labor,Samosa,5,2507,5,Yes,Low,10,6,No,No,19.8,Normal,Normal,No,Low
+51,Female,Central Chennai,Middle,Business,Samosa,0,2867,2,Yes,Low,5,7,No,Yes,18.7,Normal,Normal,No,Low
+52,Male,North Chennai,Middle,Business,Samosa,6,3238,9,No,Low,5,8,No,No,24.7,Elevated,Normal,Yes,Medium
+33,Female,Central Chennai,High,Student,Chips,8,3521,7,No,Moderate,8,7,No,Yes,23.9,Elevated,Normal,Yes,Medium
+22,Female,South Chennai,Low,Business,Burger,4,3069,10,Yes,High,11,5,No,Yes,21.7,Normal,Normal,No,Low
+59,Male,South Chennai,Low,Student,Fried Rice,4,2907,5,Yes,Low,11,4,Yes,Yes,18.8,Normal,Normal,No,Low
+15,Male,South Chennai,High,Labor,Samosa,3,2006,6,Yes,Low,3,8,No,No,20.5,Normal,Normal,No,Low
+36,Female,North Chennai,Middle,Labor,Fried Rice,2,1950,0,No,Low,4,6,No,Yes,13.7,Normal,Normal,No,Low
+31,Male,Central Chennai,High,Labor,Samosa,8,2467,2,Yes,Low,4,4,Yes,No,26.7,Elevated,Normal,No,Medium
+21,Female,North Chennai,High,Office,Chips,4,2327,2,Yes,Low,7,4,Yes,Yes,19.0,Normal,Normal,No,Low
+39,Male,Central Chennai,Low,Labor,Burger,7,1964,1,No,Low,4,5,No,Yes,26.4,Elevated,Normal,No,Medium
+59,Male,South Chennai,High,Business,Burger,8,2716,6,Yes,Low,12,5,No,Yes,26.9,Elevated,Normal,No,Medium
+18,Female,North Chennai,Middle,IT,Samosa,4,2968,8,Yes,Moderate,6,5,Yes,No,23.3,Elevated,Normal,No,Medium
+50,Male,Central Chennai,Middle,Student,Chips,9,2809,3,Yes,Low,5,8,Yes,No,23.1,Elevated,Normal,Yes,Medium
+20,Female,Central Chennai,Middle,Office,Pizza,8,1836,4,No,High,4,7,No,No,21.2,Normal,Normal,No,Low
+45,Male,South Chennai,High,Labor,Fried Rice,1,2132,2,No,High,9,4,Yes,Yes,16.0,Normal,Normal,No,Low
+33,Female,North Chennai,Low,Labor,Fried Rice,8,2202,10,No,Moderate,11,7,No,Yes,27.5,High,Pre-diabetic,Yes,High
+58,Female,North Chennai,Middle,IT,Shawarma,10,2213,8,Yes,Low,4,7,No,Yes,27.0,High,Diabetic,Yes,High
+53,Male,North Chennai,Middle,IT,Chips,3,1844,3,Yes,Low,7,5,No,Yes,22.0,Normal,Normal,No,Low
+41,Female,South Chennai,Middle,Office,Shawarma,5,3225,4,No,Low,8,7,No,No,22.6,Normal,Normal,No,Low
+24,Male,North Chennai,Middle,Student,Samosa,5,2005,0,No,Moderate,8,4,Yes,Yes,24.0,Elevated,Normal,No,Medium
+40,Male,South Chennai,Low,Labor,Shawarma,5,1861,10,Yes,Moderate,3,4,No,Yes,21.3,Normal,Normal,No,Low
+33,Male,South Chennai,Low,Office,Burger,1,2219,1,No,High,4,6,Yes,No,18.6,Normal,Normal,No,Low
+53,Female,South Chennai,Middle,Business,Fried Rice,6,2667,8,Yes,High,11,8,No,No,21.5,Normal,Normal,No,Low
+17,Female,Central Chennai,High,Business,Shawarma,12,3291,1,Yes,Low,11,7,No,No,28.2,High,Diabetic,Yes,High
+59,Male,North Chennai,Low,Office,Burger,5,2619,4,No,Moderate,5,8,Yes,Yes,27.2,High,Pre-diabetic,Yes,High
+27,Male,North Chennai,Low,Labor,Chips,10,1818,7,Yes,Low,8,8,No,No,26.3,Elevated,Normal,Yes,Medium
+42,Female,South Chennai,High,Office,Shawarma,13,2164,2,No,Low,3,8,No,Yes,24.0,Elevated,Normal,Yes,Medium
+34,Male,South Chennai,Low,Labor,Samosa,0,3123,5,Yes,Low,4,8,No,No,15.6,Normal,Normal,No,Low
+42,Male,North Chennai,High,IT,Samosa,1,2830,3,Yes,Low,8,4,No,No,17.2,Normal,Normal,No,Low
+22,Female,South Chennai,Middle,Office,Samosa,6,3584,10,No,High,8,7,No,No,23.2,Elevated,Normal,No,Medium
+55,Male,North Chennai,High,Labor,Fried Rice,0,2227,6,No,Low,11,6,No,Yes,16.6,Normal,Normal,No,Low
+53,Female,Central Chennai,Low,Office,Shawarma,14,2940,9,Yes,Moderate,4,8,No,No,28.6,High,Diabetic,Yes,High
+15,Male,South Chennai,Low,Office,Chips,0,2379,2,Yes,Moderate,2,6,No,Yes,15.1,Normal,Normal,No,Low
+17,Female,North Chennai,Middle,Labor,Shawarma,0,3330,5,No,Moderate,4,4,No,No,18.0,Normal,Normal,No,Low
+27,Male,South Chennai,High,Labor,Fried Rice,7,2345,9,Yes,Low,6,4,Yes,No,23.0,Elevated,Normal,Yes,Medium
+42,Male,North Chennai,Middle,Student,Burger,3,3529,8,No,High,8,5,No,No,21.5,Normal,Normal,No,Low
+39,Female,North Chennai,Low,Office,Fried Rice,3,2124,10,No,Moderate,5,8,No,No,23.2,Elevated,Normal,Yes,Medium
+47,Male,South Chennai,Middle,Business,Samosa,12,1854,9,Yes,Low,12,5,No,No,27.4,High,Pre-diabetic,Yes,High
+52,Female,Central Chennai,Middle,Office,Burger,1,2577,0,Yes,Low,12,6,No,Yes,20.9,Normal,Normal,No,Low
+20,Male,North Chennai,Middle,Office,Samosa,10,2791,2,Yes,Moderate,2,7,No,No,20.4,Normal,Normal,No,Low
+58,Female,North Chennai,Middle,Labor,Pizza,10,1841,1,No,High,7,5,No,No,26.4,Elevated,Normal,Yes,Medium
+59,Female,North Chennai,High,Office,Fried Rice,10,3120,7,Yes,Moderate,3,4,No,No,26.9,Elevated,Normal,Yes,Medium
+46,Female,Central Chennai,Middle,Office,Fried Rice,0,2030,6,Yes,High,4,8,Yes,No,14.9,Normal,Normal,No,Low
+59,Female,Central Chennai,Low,Business,Chips,11,2252,1,Yes,Moderate,5,6,Yes,No,23.5,Elevated,Normal,No,Medium
+35,Male,South Chennai,Middle,Labor,Shawarma,9,2193,5,No,Low,7,4,No,Yes,26.2,Elevated,Normal,No,Medium
+30,Male,Central Chennai,Low,Office,Burger,8,3345,2,Yes,Low,7,7,No,No,27.6,High,Pre-diabetic,Yes,High
+35,Female,South Chennai,Middle,IT,Burger,6,3181,7,Yes,Low,8,8,No,Yes,22.3,Normal,Normal,No,Low
+25,Female,South Chennai,Middle,Student,Chips,3,3267,9,No,Moderate,6,7,Yes,No,20.9,Normal,Normal,No,Low
+51,Female,Central Chennai,Low,Business,Chips,11,2951,2,No,Moderate,8,7,Yes,No,29.7,High,Pre-diabetic,Yes,High
+50,Male,South Chennai,Low,Office,Shawarma,5,2490,9,No,Low,3,8,Yes,Yes,25.6,Elevated,Normal,No,Medium
+49,Male,Central Chennai,Low,IT,Samosa,13,3228,8,Yes,Moderate,2,8,No,No,25.6,Elevated,Normal,No,Medium
+33,Male,South Chennai,High,Office,Shawarma,1,2191,0,Yes,Low,11,7,No,No,17.1,Normal,Normal,No,Low
+34,Male,Central Chennai,High,Office,Fried Rice,6,3016,4,No,Low,9,6,Yes,No,22.8,Normal,Normal,No,Low
+32,Female,Central Chennai,Low,Labor,Samosa,1,2403,2,Yes,Low,2,8,No,Yes,18.1,Normal,Normal,No,Low
+55,Female,South Chennai,High,Labor,Pizza,9,2680,5,No,Low,3,4,No,Yes,20.9,Normal,Normal,No,Low
+28,Female,North Chennai,Middle,Labor,Shawarma,7,3566,9,No,Low,12,5,Yes,No,26.5,Elevated,Normal,No,Medium
+29,Male,South Chennai,Low,IT,Chips,7,2901,1,Yes,Low,11,6,No,Yes,25.0,Elevated,Normal,No,Medium
+45,Male,Central Chennai,Low,Office,Samosa,0,1884,8,No,Low,7,8,No,No,15.9,Normal,Normal,No,Low
+15,Male,North Chennai,Middle,Student,Shawarma,12,2853,5,No,Low,2,8,Yes,No,27.7,High,Diabetic,Yes,High
+17,Female,South Chennai,Middle,Business,Burger,7,3548,6,Yes,Moderate,11,6,Yes,Yes,26.5,Elevated,Normal,No,Medium
+30,Female,South Chennai,Middle,Labor,Pizza,1,1848,4,Yes,Low,4,5,No,No,20.3,Normal,Normal,No,Low
+37,Male,South Chennai,Low,Labor,Fried Rice,5,2968,8,Yes,High,8,7,No,No,22.0,Normal,Normal,No,Low
+25,Female,North Chennai,Low,Office,Burger,12,1868,0,Yes,Low,9,4,No,No,30.1,High,Diabetic,Yes,High
+26,Male,Central Chennai,Middle,Office,Burger,0,2881,4,Yes,Low,5,8,No,Yes,17.2,Normal,Normal,No,Low
+24,Male,South Chennai,Low,IT,Pizza,4,2496,10,No,Low,4,5,Yes,No,23.4,Elevated,Normal,No,Medium
+46,Female,South Chennai,Low,IT,Fried Rice,10,3397,9,No,Low,2,4,No,Yes,27.0,High,Pre-diabetic,Yes,High
+30,Male,South Chennai,Low,Labor,Chips,6,2278,10,Yes,High,10,6,No,No,24.9,Elevated,Normal,No,Medium
+22,Female,South Chennai,High,Office,Samosa,12,2619,5,Yes,Low,11,8,No,Yes,30.4,High,Pre-diabetic,Yes,High
+52,Male,South Chennai,High,Student,Fried Rice,9,3268,6,No,High,7,7,No,No,29.3,High,Pre-diabetic,Yes,High
+26,Female,Central Chennai,Middle,Business,Shawarma,0,3119,3,Yes,High,7,6,No,No,16.4,Normal,Normal,No,Low
+38,Female,Central Chennai,High,Office,Burger,14,3501,0,No,Moderate,10,8,No,No,33.5,High,Diabetic,Yes,High
+42,Female,South Chennai,Low,Office,Shawarma,1,2994,10,Yes,Moderate,2,5,No,No,22.7,Normal,Normal,No,Low
+22,Male,North Chennai,Middle,IT,Chips,6,3398,7,Yes,Moderate,7,4,No,Yes,22.6,Normal,Normal,No,Low
+42,Male,Central Chennai,Low,Business,Shawarma,5,1946,9,Yes,Low,6,4,Yes,No,22.1,Normal,Normal,No,Low
+50,Female,North Chennai,Middle,Labor,Fried Rice,2,3307,3,No,Moderate,12,8,No,Yes,18.9,Normal,Normal,No,Low
+40,Female,Central Chennai,High,Office,Shawarma,13,3129,2,Yes,Low,7,6,No,Yes,30.6,High,Pre-diabetic,Yes,High
+22,Male,South Chennai,Middle,Labor,Chips,9,3496,6,No,Low,12,7,No,Yes,22.7,Normal,Normal,No,Low
+42,Male,Central Chennai,Middle,Office,Chips,1,3476,1,Yes,Moderate,9,5,No,No,18.2,Normal,Normal,No,Low
+42,Male,South Chennai,Middle,Labor,Chips,9,2815,7,Yes,Moderate,6,8,Yes,No,24.4,Elevated,Normal,No,Medium
+51,Female,Central Chennai,Low,Business,Fried Rice,3,2408,5,Yes,High,3,5,Yes,No,19.1,Normal,Normal,No,Low
+55,Male,South Chennai,High,IT,Chips,2,2245,6,No,Low,3,4,Yes,No,18.5,Normal,Normal,No,Low
+50,Male,South Chennai,Middle,Business,Burger,6,2020,4,No,High,11,7,No,No,22.5,Normal,Normal,No,Low
+41,Female,South Chennai,Middle,Student,Chips,7,3378,8,Yes,Low,6,5,No,No,25.6,Elevated,Normal,Yes,Medium
+31,Male,South Chennai,Middle,IT,Shawarma,1,3201,4,Yes,Low,4,8,Yes,Yes,18.4,Normal,Normal,No,Low
+23,Male,North Chennai,Middle,Business,Samosa,9,3443,10,Yes,Low,11,7,Yes,No,29.6,High,Pre-diabetic,Yes,High
+47,Male,South Chennai,Low,Student,Shawarma,6,3089,4,Yes,Low,4,6,No,Yes,24.0,Elevated,Normal,Yes,Medium
+34,Female,North Chennai,Middle,Office,Samosa,7,1894,2,Yes,Low,9,8,Yes,Yes,21.5,Normal,Normal,No,Low
+27,Female,North Chennai,Low,Office,Shawarma,5,2061,10,No,Moderate,8,5,No,No,22.3,Normal,Normal,No,Low
+42,Female,South Chennai,Middle,Labor,Fried Rice,5,2696,0,No,High,2,7,No,No,20.2,Normal,Normal,No,Low
+43,Female,North Chennai,High,IT,Shawarma,9,2894,1,Yes,Low,6,8,Yes,No,25.4,Elevated,Normal,Yes,Medium
+27,Female,Central Chennai,High,Office,Fried Rice,0,2018,7,Yes,Moderate,10,7,Yes,Yes,20.1,Normal,Normal,No,Low
+60,Female,South Chennai,Middle,IT,Fried Rice,3,3356,0,No,High,5,7,Yes,Yes,20.0,Normal,Normal,No,Low
+49,Female,North Chennai,Middle,Office,Chips,13,1891,6,No,Moderate,2,7,No,No,28.4,High,Pre-diabetic,Yes,High
+20,Male,South Chennai,Low,Labor,Burger,0,1926,4,Yes,Moderate,9,5,Yes,No,18.3,Normal,Normal,No,Low
+32,Male,South Chennai,Middle,Business,Samosa,3,1879,2,Yes,Low,6,8,No,Yes,21.1,Normal,Normal,No,Low
+19,Female,South Chennai,Low,Labor,Chips,1,3061,10,Yes,High,3,4,No,No,17.2,Normal,Normal,No,Low
+39,Male,North Chennai,Middle,Student,Chips,10,2782,6,Yes,Moderate,2,4,Yes,Yes,23.3,Elevated,Normal,Yes,Medium
+16,Male,Central Chennai,Low,Office,Fried Rice,12,3195,8,Yes,Low,4,5,Yes,Yes,29.4,High,Diabetic,Yes,High
+24,Female,Central Chennai,Low,Student,Fried Rice,4,2715,1,Yes,Low,10,5,No,Yes,22.9,Normal,Normal,No,Low
+44,Male,North Chennai,Middle,Student,Samosa,9,2285,7,No,High,2,7,No,No,27.0,High,Pre-diabetic,Yes,High
+59,Male,South Chennai,Low,IT,Shawarma,13,2493,8,Yes,Low,5,8,No,No,23.4,Elevated,Normal,No,Medium
+19,Male,North Chennai,Middle,Office,Shawarma,8,1824,10,Yes,High,9,8,Yes,Yes,24.4,Elevated,Normal,Yes,Medium
+47,Male,North Chennai,Low,Student,Chips,10,1955,2,Yes,Low,9,6,Yes,No,27.2,High,Diabetic,Yes,High
+15,Male,North Chennai,Low,Business,Pizza,14,3340,1,No,Moderate,11,6,Yes,No,28.0,High,Pre-diabetic,Yes,High
+32,Female,South Chennai,Middle,Student,Pizza,11,2431,6,No,Low,12,4,No,No,28.9,High,Pre-diabetic,Yes,High
+46,Female,North Chennai,Low,Business,Shawarma,9,3353,4,Yes,Moderate,12,6,No,No,29.1,High,Pre-diabetic,Yes,High
+25,Female,South Chennai,Low,IT,Pizza,2,3533,4,Yes,High,9,6,No,Yes,24.0,Elevated,Normal,No,Medium
+35,Male,North Chennai,Middle,Student,Shawarma,7,2880,9,No,Low,11,4,No,No,27.3,High,Diabetic,Yes,High
+40,Female,Central Chennai,Low,Labor,Fried Rice,2,3428,4,Yes,Moderate,9,4,Yes,No,19.8,Normal,Normal,No,Low
+39,Male,North Chennai,High,IT,Chips,5,1818,3,Yes,Low,5,6,No,Yes,24.2,Elevated,Normal,No,Medium
+36,Male,North Chennai,Low,Business,Burger,3,3207,4,Yes,Low,9,8,No,No,21.9,Normal,Normal,No,Low
+41,Male,Central Chennai,Low,IT,Chips,7,3016,3,Yes,Low,10,6,No,No,23.5,Elevated,Normal,No,Medium
+27,Male,South Chennai,Middle,Student,Shawarma,10,2036,5,Yes,Moderate,8,7,No,No,25.3,Elevated,Normal,No,Medium
+47,Female,South Chennai,Low,Office,Shawarma,5,3210,3,No,Low,3,7,No,No,20.7,Normal,Normal,No,Low
+48,Female,North Chennai,Low,Office,Chips,7,3249,1,No,Low,10,7,No,Yes,22.1,Normal,Normal,No,Low
+55,Male,Central Chennai,Middle,Business,Samosa,0,2076,8,Yes,Low,12,5,No,No,18.3,Normal,Normal,No,Low
+49,Female,South Chennai,Low,Business,Shawarma,5,3050,1,No,Moderate,9,7,Yes,Yes,23.2,Elevated,Normal,No,Medium
+15,Male,North Chennai,High,Office,Pizza,0,2544,8,Yes,Moderate,6,8,No,Yes,18.9,Normal,Normal,No,Low
+35,Female,Central Chennai,Low,Business,Pizza,0,2351,9,Yes,Low,4,5,Yes,No,16.5,Normal,Normal,No,Low
+20,Female,South Chennai,Middle,IT,Shawarma,7,3146,5,No,Low,8,5,No,No,27.2,High,Diabetic,Yes,High
+42,Male,South Chennai,High,Labor,Shawarma,14,2976,8,No,High,3,7,Yes,No,30.4,High,Pre-diabetic,Yes,High
+31,Female,Central Chennai,Middle,Labor,Samosa,6,2438,8,Yes,Low,4,6,No,Yes,23.8,Elevated,Normal,Yes,Medium
+19,Male,Central Chennai,High,IT,Pizza,2,2036,2,Yes,High,10,4,No,No,18.8,Normal,Normal,No,Low
+45,Female,Central Chennai,Middle,Labor,Shawarma,5,2797,0,No,High,5,6,No,No,25.3,Elevated,Normal,Yes,Medium
+19,Male,Central Chennai,High,Student,Shawarma,14,1854,0,No,Moderate,5,6,Yes,No,30.9,High,Pre-diabetic,Yes,High
+52,Male,North Chennai,Low,IT,Samosa,8,3259,2,No,Low,4,5,Yes,No,23.8,Elevated,Normal,Yes,Medium
+17,Female,Central Chennai,Middle,Business,Samosa,6,2483,4,Yes,High,6,5,No,No,22.1,Normal,Normal,No,Low
+37,Female,South Chennai,Middle,IT,Chips,11,1908,2,Yes,Moderate,4,5,No,No,26.6,Elevated,Normal,Yes,Medium
+51,Male,South Chennai,Middle,Office,Samosa,2,3007,8,Yes,Moderate,10,8,No,Yes,17.4,Normal,Normal,No,Low
+51,Female,North Chennai,Middle,Business,Burger,13,3191,8,Yes,Low,4,8,No,Yes,30.1,High,Diabetic,Yes,High
+24,Female,South Chennai,Middle,Office,Pizza,13,3021,2,No,Low,3,4,No,No,27.3,High,Pre-diabetic,Yes,High
+24,Male,South Chennai,Low,Business,Chips,12,3194,2,Yes,Low,6,5,No,No,29.1,High,Pre-diabetic,Yes,High
+33,Male,Central Chennai,Low,Labor,Burger,5,2172,4,Yes,Moderate,7,7,No,Yes,20.9,Normal,Normal,No,Low
+31,Female,South Chennai,Middle,IT,Shawarma,10,2772,1,No,Moderate,2,5,No,No,27.2,High,Diabetic,Yes,High
+35,Male,North Chennai,Middle,Student,Shawarma,3,3320,5,Yes,Low,12,8,No,No,22.3,Normal,Normal,No,Low
+28,Male,Central Chennai,High,Business,Chips,13,3422,6,Yes,Moderate,7,5,Yes,No,28.3,High,Pre-diabetic,Yes,High
+23,Male,Central Chennai,Middle,Business,Samosa,12,2000,8,No,Low,11,8,Yes,Yes,28.5,High,Pre-diabetic,Yes,High
+60,Female,North Chennai,High,Office,Shawarma,2,2648,5,No,Moderate,4,5,No,No,16.2,Normal,Normal,No,Low
+15,Female,Central Chennai,Middle,Labor,Fried Rice,8,2308,2,No,High,5,7,Yes,No,27.5,High,Pre-diabetic,Yes,High
+59,Male,Central Chennai,Low,Office,Chips,9,3145,4,Yes,Low,7,4,No,Yes,28.4,High,Diabetic,Yes,High
+27,Female,North Chennai,Low,Office,Burger,1,2074,3,No,Low,9,7,No,Yes,15.8,Normal,Normal,No,Low
+18,Male,Central Chennai,Middle,Labor,Chips,0,2010,4,No,Low,10,8,No,No,15.9,Normal,Normal,No,Low
+15,Female,North Chennai,Middle,Student,Pizza,14,2303,7,Yes,Moderate,7,6,No,No,29.9,High,Pre-diabetic,Yes,High
+54,Male,North Chennai,Low,Office,Samosa,13,2941,7,Yes,Moderate,8,7,Yes,No,29.3,High,Pre-diabetic,Yes,High
+46,Male,South Chennai,Middle,Office,Samosa,1,2502,5,No,High,6,5,Yes,No,17.2,Normal,Normal,No,Low
+48,Female,South Chennai,High,Business,Chips,6,3377,0,Yes,Low,10,4,No,Yes,21.9,Normal,Normal,No,Low
+42,Male,Central Chennai,Middle,Labor,Shawarma,9,1841,7,No,High,5,5,Yes,No,26.4,Elevated,Normal,No,Medium
+45,Female,Central Chennai,Middle,IT,Shawarma,0,2114,7,Yes,Low,11,5,No,Yes,22.2,Normal,Normal,No,Low
+22,Female,North Chennai,Middle,Student,Fried Rice,5,2587,1,Yes,Moderate,12,7,No,Yes,22.9,Normal,Normal,No,Low
+53,Male,Central Chennai,Low,Student,Fried Rice,13,2128,3,Yes,Low,7,4,No,Yes,29.3,High,Diabetic,Yes,High
+40,Male,North Chennai,Middle,Labor,Samosa,6,2840,1,No,High,6,6,No,Yes,22.0,Normal,Normal,No,Low
+48,Female,North Chennai,Middle,Business,Fried Rice,8,2082,3,Yes,Moderate,2,5,No,No,21.9,Normal,Normal,No,Low
+17,Male,Central Chennai,Low,Business,Burger,14,2742,9,Yes,Moderate,6,4,No,No,29.3,High,Diabetic,Yes,High
+26,Male,North Chennai,Middle,Labor,Fried Rice,13,2057,6,No,High,6,6,Yes,No,31.4,High,Pre-diabetic,Yes,High
+15,Male,South Chennai,Middle,Business,Burger,7,2374,8,No,Low,10,5,No,No,20.7,Normal,Normal,No,Low
+58,Male,Central Chennai,High,Student,Fried Rice,5,2373,7,No,Low,2,4,No,No,21.8,Normal,Normal,No,Low
+19,Male,South Chennai,High,Student,Samosa,2,2411,8,Yes,High,6,7,No,No,19.0,Normal,Normal,No,Low
+44,Female,Central Chennai,Low,IT,Samosa,7,2842,7,Yes,Low,8,5,Yes,No,24.6,Elevated,Normal,Yes,Medium
+44,Female,North Chennai,Middle,Labor,Burger,6,3352,1,No,Low,12,5,Yes,No,25.8,Elevated,Normal,No,Medium
+31,Male,Central Chennai,Middle,Office,Chips,2,2636,6,No,Moderate,7,4,No,Yes,20.1,Normal,Normal,No,Low
+37,Male,South Chennai,High,Office,Samosa,8,2222,1,Yes,Moderate,7,5,No,Yes,24.2,Elevated,Normal,No,Medium
+29,Male,North Chennai,Low,IT,Chips,11,3289,10,Yes,Low,8,6,No,Yes,26.4,Elevated,Normal,No,Medium
+51,Female,Central Chennai,Middle,IT,Shawarma,1,3196,1,No,Low,7,5,No,No,21.4,Normal,Normal,No,Low
+35,Male,Central Chennai,Middle,Business,Burger,2,2557,3,Yes,Low,6,8,No,No,20.7,Normal,Normal,No,Low
+28,Female,Central Chennai,Low,IT,Samosa,1,2562,0,No,Low,11,6,Yes,Yes,25.1,Elevated,Normal,Yes,Medium
+16,Female,South Chennai,Low,IT,Pizza,12,2904,4,Yes,High,6,4,No,Yes,28.2,High,Diabetic,Yes,High
+25,Female,South Chennai,Middle,Office,Shawarma,0,3374,5,Yes,High,10,6,No,Yes,16.9,Normal,Normal,No,Low
+53,Male,Central Chennai,Middle,Business,Chips,3,3371,8,No,Moderate,9,8,No,No,21.0,Normal,Normal,No,Low
+52,Female,North Chennai,Low,IT,Samosa,4,2223,9,Yes,Low,11,8,No,Yes,22.3,Normal,Normal,No,Low
+48,Male,North Chennai,Middle,IT,Burger,12,2228,7,Yes,High,5,5,No,Yes,29.6,High,Diabetic,Yes,High
+52,Female,South Chennai,Middle,Business,Fried Rice,5,3211,1,Yes,Moderate,5,5,No,Yes,23.7,Elevated,Normal,Yes,Medium
+48,Male,North Chennai,Middle,Labor,Pizza,4,3532,0,Yes,Low,11,7,Yes,No,23.0,Elevated,Normal,No,Medium
+32,Female,South Chennai,Low,Business,Chips,0,3493,1,No,High,6,6,No,No,19.6,Normal,Normal,No,Low
+44,Male,Central Chennai,High,Office,Shawarma,2,2003,6,No,Moderate,4,7,No,No,20.9,Normal,Normal,No,Low
+29,Female,South Chennai,Low,Labor,Burger,0,1995,3,No,Moderate,9,8,No,Yes,19.9,Normal,Normal,No,Low
+41,Male,South Chennai,Middle,Student,Pizza,10,2527,9,Yes,Moderate,8,5,No,No,22.6,Normal,Normal,No,Low
+48,Male,Central Chennai,Low,Business,Burger,4,2084,4,Yes,Low,6,5,Yes,Yes,21.8,Normal,Normal,No,Low
+52,Male,North Chennai,Low,Office,Samosa,4,1995,6,Yes,Low,11,5,Yes,Yes,20.5,Normal,Normal,No,Low
+47,Male,South Chennai,Middle,Labor,Fried Rice,11,2106,2,No,Moderate,4,4,No,No,29.6,High,Diabetic,Yes,High
+38,Female,South Chennai,Low,Business,Shawarma,10,3487,9,No,Low,6,8,No,Yes,21.2,Normal,Normal,No,Low
+29,Female,Central Chennai,High,IT,Burger,12,1813,1,No,Low,4,5,No,No,31.0,High,Diabetic,Yes,High
+44,Male,North Chennai,Low,Business,Chips,5,2969,6,Yes,Moderate,11,8,No,Yes,20.6,Normal,Normal,No,Low
+56,Female,South Chennai,Middle,Student,Samosa,7,2880,4,Yes,Moderate,6,5,No,Yes,21.8,Normal,Normal,No,Low
+31,Male,Central Chennai,Low,Business,Samosa,9,2522,0,Yes,Moderate,2,6,Yes,No,25.4,Elevated,Normal,No,Medium
+19,Male,South Chennai,Low,Labor,Shawarma,11,2579,0,Yes,Moderate,7,8,No,No,26.2,Elevated,Normal,Yes,Medium
+43,Female,Central Chennai,Low,Labor,Samosa,0,3033,8,Yes,High,11,7,No,No,21.7,Normal,Normal,No,Low
+18,Male,North Chennai,Middle,Business,Chips,3,2328,4,No,Moderate,5,4,No,No,23.2,Elevated,Normal,Yes,Medium
+24,Male,North Chennai,Middle,Labor,Burger,9,2597,0,Yes,Low,5,7,Yes,No,24.0,Elevated,Normal,No,Medium
+31,Female,North Chennai,Middle,IT,Shawarma,10,2143,6,Yes,Low,9,8,No,No,28.5,High,Diabetic,Yes,High
+24,Male,North Chennai,Middle,Business,Samosa,0,3538,8,Yes,Low,3,5,Yes,No,16.0,Normal,Normal,No,Low
+31,Male,South Chennai,Middle,IT,Samosa,8,3434,10,No,Low,5,8,No,Yes,22.7,Normal,Normal,No,Low
+34,Male,South Chennai,Low,IT,Chips,10,3102,0,No,Low,3,4,No,Yes,27.8,High,Pre-diabetic,Yes,High
+38,Male,North Chennai,Middle,Office,Fried Rice,6,2008,9,No,Low,2,8,Yes,No,24.3,Elevated,Normal,No,Medium
+19,Female,North Chennai,High,Business,Fried Rice,6,2440,3,No,Moderate,11,5,No,Yes,23.2,Elevated,Normal,No,Medium
+48,Female,North Chennai,Middle,Labor,Samosa,11,3158,2,Yes,High,4,7,No,Yes,25.9,Elevated,Normal,No,Medium
+20,Female,South Chennai,Middle,IT,Burger,4,3111,4,No,Low,9,6,Yes,Yes,22.2,Normal,Normal,No,Low
+16,Male,North Chennai,Low,Office,Shawarma,6,2051,6,Yes,Moderate,7,7,Yes,Yes,20.9,Normal,Normal,No,Low
+27,Male,North Chennai,Middle,Business,Samosa,11,3088,7,Yes,Moderate,8,5,No,Yes,31.1,High,Pre-diabetic,Yes,High
+57,Female,North Chennai,Middle,Business,Pizza,14,2070,1,No,Low,3,5,No,Yes,27.9,High,Diabetic,Yes,High
+57,Male,Central Chennai,Middle,Student,Shawarma,1,2719,6,No,High,7,4,No,Yes,17.8,Normal,Normal,No,Low
+25,Male,North Chennai,High,Student,Fried Rice,13,3523,0,Yes,Moderate,9,8,No,Yes,32.6,High,Diabetic,Yes,High
+37,Male,Central Chennai,Low,IT,Samosa,12,2218,6,Yes,Low,9,8,No,No,28.6,High,Pre-diabetic,Yes,High
+30,Male,Central Chennai,Low,Student,Chips,3,3549,7,Yes,Moderate,5,7,No,Yes,23.5,Elevated,Normal,No,Medium
+45,Female,North Chennai,Middle,IT,Pizza,13,2594,1,Yes,Low,7,6,No,No,28.9,High,Pre-diabetic,Yes,High
+25,Female,Central Chennai,High,Labor,Samosa,13,3034,8,Yes,Moderate,6,6,Yes,No,34.1,High,Diabetic,Yes,High
+30,Female,North Chennai,Low,IT,Burger,6,3188,0,Yes,Low,10,4,No,No,25.4,Elevated,Normal,No,Medium
+22,Male,South Chennai,Low,Student,Pizza,2,2899,5,Yes,High,9,5,No,No,18.6,Normal,Normal,No,Low
+18,Female,South Chennai,Low,Labor,Samosa,1,3483,0,No,Low,3,4,Yes,Yes,16.8,Normal,Normal,No,Low
+54,Female,South Chennai,Low,Student,Burger,9,3144,2,Yes,Moderate,8,8,Yes,Yes,22.4,Normal,Normal,No,Low
+18,Male,South Chennai,Middle,IT,Pizza,1,2524,10,Yes,Low,8,5,Yes,No,16.3,Normal,Normal,No,Low
+39,Male,Central Chennai,Middle,Office,Burger,12,2232,5,Yes,Moderate,12,4,No,Yes,28.7,High,Pre-diabetic,Yes,High
+17,Female,North Chennai,Low,Business,Burger,0,1908,2,No,Moderate,2,7,No,No,14.3,Normal,Normal,No,Low
+46,Female,North Chennai,Middle,Student,Pizza,4,2440,7,Yes,Moderate,2,8,No,No,14.4,Normal,Normal,No,Low
+17,Female,North Chennai,Low,IT,Pizza,11,3345,4,Yes,Moderate,5,6,Yes,Yes,28.8,High,Diabetic,Yes,High
+41,Female,South Chennai,Low,Labor,Burger,5,2870,1,Yes,Moderate,6,4,Yes,No,24.1,Elevated,Normal,Yes,Medium
+43,Male,South Chennai,Middle,Student,Fried Rice,5,2178,3,No,High,5,8,No,No,21.7,Normal,Normal,No,Low
+46,Female,North Chennai,High,Student,Pizza,8,2919,8,No,Moderate,8,8,No,Yes,22.1,Normal,Normal,No,Low
+33,Female,South Chennai,High,Business,Samosa,3,2757,3,No,High,4,6,Yes,Yes,23.0,Elevated,Normal,No,Medium
+35,Male,North Chennai,Low,IT,Shawarma,0,1902,9,No,High,8,6,No,No,17.4,Normal,Normal,No,Low
+19,Female,North Chennai,High,Office,Chips,5,2691,9,No,Low,9,6,No,No,20.8,Normal,Normal,No,Low
+32,Male,North Chennai,Middle,Labor,Burger,14,2653,7,No,Low,7,4,Yes,Yes,31.3,High,Diabetic,Yes,High
+42,Male,North Chennai,Middle,IT,Burger,4,2969,4,Yes,Low,7,6,No,Yes,21.6,Normal,Normal,No,Low
+56,Male,North Chennai,Middle,Labor,Chips,9,2850,10,Yes,High,9,7,Yes,No,20.8,Normal,Normal,No,Low
+36,Female,North Chennai,Middle,Student,Fried Rice,5,3555,10,No,Low,9,8,No,No,21.8,Normal,Normal,No,Low
+35,Female,North Chennai,Low,Business,Chips,2,2329,9,Yes,Moderate,8,6,No,No,19.8,Normal,Normal,No,Low
+20,Male,South Chennai,Low,Business,Pizza,1,2478,0,Yes,High,7,8,No,No,17.1,Normal,Normal,No,Low
+15,Female,North Chennai,Low,Office,Chips,5,2788,6,No,Low,7,5,No,Yes,19.8,Normal,Normal,No,Low
+19,Female,North Chennai,Low,Business,Burger,12,2905,2,Yes,Moderate,11,5,No,No,26.9,Elevated,Normal,No,Medium
+55,Male,South Chennai,Middle,Student,Chips,0,2227,9,No,Low,12,6,No,No,19.6,Normal,Normal,No,Low
+26,Male,South Chennai,Middle,Office,Shawarma,6,3407,7,No,Low,7,8,Yes,No,23.9,Elevated,Normal,No,Medium
+40,Female,South Chennai,Middle,IT,Samosa,6,2621,2,Yes,Moderate,9,5,No,Yes,22.8,Normal,Normal,No,Low
+60,Male,North Chennai,Low,Business,Pizza,9,3302,0,No,Low,2,6,Yes,Yes,25.5,Elevated,Normal,No,Medium
+48,Female,Central Chennai,High,Office,Chips,12,3589,4,Yes,Low,6,8,No,No,26.7,Elevated,Normal,Yes,Medium
+28,Female,Central Chennai,High,Student,Burger,6,2985,1,Yes,High,4,6,Yes,Yes,20.7,Normal,Normal,No,Low
+40,Female,South Chennai,Middle,Labor,Samosa,14,2731,10,Yes,Low,9,8,No,No,30.4,High,Diabetic,Yes,High
+59,Female,Central Chennai,High,Labor,Pizza,11,3225,3,No,High,12,5,Yes,Yes,26.5,Elevated,Normal,No,Medium
+41,Male,South Chennai,Middle,Student,Burger,10,3331,0,No,High,7,6,No,Yes,30.4,High,Pre-diabetic,Yes,High
+23,Male,North Chennai,High,Student,Fried Rice,9,2861,8,Yes,Low,3,5,No,Yes,22.3,Normal,Normal,No,Low
+40,Male,Central Chennai,Low,Labor,Shawarma,0,2310,5,No,Low,8,6,No,No,18.4,Normal,Normal,No,Low
+36,Male,North Chennai,Middle,Office,Fried Rice,14,2192,7,Yes,Moderate,8,4,No,No,31.3,High,Diabetic,Yes,High
+44,Female,Central Chennai,Low,Labor,Shawarma,3,2512,10,No,Moderate,6,5,No,No,20.5,Normal,Normal,No,Low
+57,Female,North Chennai,Low,Student,Chips,12,2293,3,Yes,Low,9,5,No,No,32.1,High,Diabetic,Yes,High
+31,Male,Central Chennai,Low,Business,Pizza,6,3023,8,No,Moderate,6,7,Yes,Yes,17.1,Normal,Normal,No,Low
+40,Female,North Chennai,Middle,IT,Chips,10,3078,1,Yes,Low,2,5,No,Yes,26.7,Elevated,Normal,No,Medium
+50,Female,North Chennai,Middle,Business,Shawarma,8,3002,8,Yes,High,10,8,No,No,24.3,Elevated,Normal,Yes,Medium
+15,Female,Central Chennai,Middle,Business,Shawarma,4,2346,4,Yes,Low,5,6,No,No,22.0,Normal,Normal,No,Low
+22,Male,North Chennai,Low,Student,Shawarma,12,2393,5,No,Low,3,4,Yes,No,28.3,High,Diabetic,Yes,High
+49,Male,North Chennai,High,Labor,Samosa,1,2188,2,Yes,Low,5,8,No,No,17.3,Normal,Normal,No,Low
+29,Male,North Chennai,Middle,Office,Burger,6,3221,3,No,High,10,8,No,Yes,20.6,Normal,Normal,No,Low
+36,Female,Central Chennai,Middle,Business,Pizza,9,3555,5,Yes,Moderate,3,8,No,Yes,23.0,Elevated,Normal,Yes,Medium
+28,Male,Central Chennai,Middle,Labor,Chips,0,1957,6,Yes,High,5,8,No,No,22.9,Normal,Normal,No,Low
+40,Male,North Chennai,Low,Office,Chips,6,2827,0,Yes,Low,3,4,Yes,Yes,24.0,Elevated,Normal,Yes,Medium
+42,Male,North Chennai,Low,Business,Fried Rice,5,1966,6,No,Low,6,7,No,Yes,23.7,Elevated,Normal,No,Medium
+37,Male,Central Chennai,High,Office,Shawarma,6,3291,0,Yes,Low,4,5,No,No,22.0,Normal,Normal,No,Low
+28,Male,Central Chennai,Low,Labor,Shawarma,13,2759,4,No,Moderate,11,8,No,Yes,27.8,High,Diabetic,Yes,High
+38,Male,North Chennai,Middle,IT,Shawarma,12,2208,5,No,Moderate,3,5,Yes,No,29.5,High,Pre-diabetic,Yes,High
+16,Female,North Chennai,High,Labor,Chips,9,3235,1,No,Moderate,10,5,Yes,Yes,22.8,Normal,Normal,No,Low
+59,Female,North Chennai,Middle,Student,Fried Rice,2,3027,9,Yes,Low,6,8,No,No,17.3,Normal,Normal,No,Low
+40,Male,South Chennai,Low,Office,Burger,14,1993,8,No,High,11,7,Yes,No,30.0,High,Diabetic,Yes,High
+28,Male,Central Chennai,Low,IT,Samosa,2,2034,9,No,Low,6,5,No,No,21.4,Normal,Normal,No,Low
+21,Female,South Chennai,Low,Office,Pizza,6,2517,5,Yes,High,2,6,No,No,22.8,Normal,Normal,No,Low
+17,Female,Central Chennai,Middle,Office,Burger,12,2973,6,No,Low,7,5,No,Yes,27.8,High,Pre-diabetic,Yes,High
+37,Male,Central Chennai,Middle,Business,Chips,1,2982,9,Yes,Moderate,8,8,Yes,No,18.8,Normal,Normal,No,Low
+60,Male,Central Chennai,Low,Student,Samosa,0,3102,7,Yes,Low,2,4,No,No,16.6,Normal,Normal,No,Low
+57,Male,Central Chennai,High,Office,Samosa,8,2615,10,Yes,Low,10,5,No,No,27.8,High,Pre-diabetic,Yes,High
+59,Male,Central Chennai,Middle,Labor,Samosa,8,2203,9,Yes,Moderate,9,7,No,Yes,25.4,Elevated,Normal,Yes,Medium
+32,Female,Central Chennai,Low,Labor,Shawarma,6,2692,0,Yes,Low,9,6,No,Yes,26.9,Elevated,Normal,No,Medium
+52,Male,Central Chennai,Middle,Business,Pizza,6,2477,7,Yes,Low,8,6,No,Yes,22.6,Normal,Normal,No,Low
+49,Male,South Chennai,Middle,Student,Chips,2,3134,3,No,Moderate,6,4,No,No,22.3,Normal,Normal,No,Low
+29,Male,North Chennai,Low,Student,Chips,9,1867,9,Yes,Moderate,4,4,No,Yes,25.9,Elevated,Normal,No,Medium
+39,Male,North Chennai,Low,Labor,Samosa,14,3286,7,Yes,High,10,5,No,No,29.7,High,Diabetic,Yes,High
+51,Female,South Chennai,High,IT,Chips,1,1887,5,Yes,Low,8,8,No,No,23.3,Elevated,Normal,No,Medium
+42,Female,South Chennai,Middle,Business,Pizza,10,2016,10,No,Moderate,12,7,No,No,29.9,High,Diabetic,Yes,High
+24,Female,South Chennai,Middle,Business,Pizza,6,1800,8,No,Moderate,11,6,No,No,24.3,Elevated,Normal,No,Medium
+53,Male,South Chennai,Middle,Labor,Fried Rice,8,2958,10,No,Low,11,4,Yes,Yes,27.7,High,Diabetic,Yes,High
+31,Male,Central Chennai,Low,Labor,Fried Rice,0,3520,3,No,Moderate,9,7,No,No,15.5,Normal,Normal,No,Low
+53,Female,North Chennai,Low,IT,Burger,12,3174,1,Yes,Low,7,8,No,No,25.7,Elevated,Normal,Yes,Medium
+36,Male,Central Chennai,Middle,IT,Pizza,13,1939,1,No,Low,12,6,Yes,No,32.5,High,Pre-diabetic,Yes,High
+40,Male,North Chennai,Low,Student,Pizza,3,2417,4,Yes,Low,6,6,No,No,20.1,Normal,Normal,No,Low
+58,Female,North Chennai,Low,Business,Pizza,5,1932,9,Yes,Low,9,8,Yes,Yes,21.6,Normal,Normal,No,Low
+39,Female,South Chennai,High,Business,Fried Rice,6,3443,8,No,Moderate,4,6,No,Yes,21.8,Normal,Normal,No,Low
+31,Female,Central Chennai,High,Labor,Samosa,9,1977,2,Yes,Moderate,8,8,No,No,25.6,Elevated,Normal,No,Medium
+27,Female,South Chennai,Middle,Student,Samosa,6,2609,7,No,High,3,6,No,No,21.7,Normal,Normal,No,Low
+34,Male,Central Chennai,High,Business,Chips,9,3181,3,No,Moderate,4,5,No,Yes,21.3,Normal,Normal,No,Low
+39,Male,North Chennai,Low,Student,Samosa,1,2179,5,Yes,Low,3,8,No,Yes,19.9,Normal,Normal,No,Low
+18,Female,South Chennai,High,Student,Shawarma,13,2707,9,Yes,High,6,7,No,Yes,28.6,High,Pre-diabetic,Yes,High
+24,Male,South Chennai,Low,Labor,Fried Rice,3,2457,5,Yes,High,8,5,No,No,24.5,Elevated,Normal,No,Medium
+17,Female,North Chennai,High,Student,Pizza,4,2249,2,No,Low,12,7,No,No,18.4,Normal,Normal,No,Low
+55,Female,North Chennai,High,IT,Samosa,13,2385,4,No,Moderate,11,6,No,No,26.6,Elevated,Normal,Yes,Medium
+59,Male,North Chennai,Middle,IT,Fried Rice,11,2262,2,Yes,High,12,7,No,No,27.6,High,Diabetic,Yes,High
+32,Female,South Chennai,High,Office,Samosa,0,2789,10,Yes,Moderate,12,5,Yes,Yes,20.9,Normal,Normal,No,Low
+50,Male,Central Chennai,Middle,Labor,Burger,0,2931,10,No,High,12,8,No,Yes,15.6,Normal,Normal,No,Low
+36,Male,South Chennai,Low,Office,Pizza,9,1921,0,No,Low,11,4,Yes,No,24.6,Elevated,Normal,No,Medium
+48,Male,Central Chennai,Middle,IT,Burger,2,1816,6,Yes,Low,2,7,No,No,18.8,Normal,Normal,No,Low
+22,Male,South Chennai,Middle,Office,Pizza,14,3019,3,Yes,Low,11,4,No,Yes,31.0,High,Diabetic,Yes,High
+54,Female,South Chennai,Low,Labor,Fried Rice,14,2126,6,No,Moderate,10,7,No,No,31.6,High,Pre-diabetic,Yes,High
+58,Male,North Chennai,Middle,Labor,Chips,9,2117,2,Yes,High,2,7,No,No,23.8,Elevated,Normal,No,Medium
+33,Female,Central Chennai,High,Student,Samosa,2,2608,10,Yes,High,2,8,No,No,18.6,Normal,Normal,No,Low
+56,Female,South Chennai,Low,Business,Samosa,11,3302,4,No,Low,11,6,No,Yes,31.0,High,Pre-diabetic,Yes,High
+55,Female,South Chennai,Middle,Student,Shawarma,7,3075,4,No,Low,9,5,No,Yes,22.2,Normal,Normal,No,Low
+51,Female,North Chennai,High,Labor,Burger,8,2302,1,Yes,High,7,5,No,Yes,27.5,High,Pre-diabetic,Yes,High
+20,Male,North Chennai,High,IT,Samosa,14,1918,10,Yes,Moderate,7,5,Yes,No,27.1,High,Pre-diabetic,Yes,High
+40,Male,Central Chennai,High,IT,Fried Rice,13,3497,9,Yes,Low,10,6,Yes,No,31.1,High,Diabetic,Yes,High
+48,Female,South Chennai,Middle,Student,Chips,10,2509,1,Yes,Moderate,5,4,No,Yes,29.6,High,Pre-diabetic,Yes,High
+59,Female,Central Chennai,High,Labor,Fried Rice,11,3321,3,No,Moderate,9,5,No,Yes,27.2,High,Diabetic,Yes,High
+20,Male,South Chennai,Middle,IT,Burger,0,3309,3,Yes,Moderate,5,4,Yes,No,19.1,Normal,Normal,No,Low
+51,Female,Central Chennai,Low,Labor,Shawarma,13,1844,3,No,Moderate,3,6,No,No,27.5,High,Pre-diabetic,Yes,High
+47,Male,North Chennai,Middle,IT,Samosa,10,2113,5,No,Low,12,6,Yes,No,28.8,High,Pre-diabetic,Yes,High
+36,Female,South Chennai,Middle,Labor,Fried Rice,1,3002,1,Yes,High,9,8,Yes,Yes,13.8,Normal,Normal,No,Low
+35,Male,Central Chennai,Low,Office,Pizza,9,2217,5,Yes,Moderate,8,5,No,No,26.5,Elevated,Normal,No,Medium
+20,Female,North Chennai,Middle,Labor,Chips,1,2355,6,Yes,Low,5,8,No,Yes,18.3,Normal,Normal,No,Low
+20,Female,North Chennai,Middle,Labor,Fried Rice,14,2901,10,No,Low,10,5,No,Yes,33.8,High,Diabetic,Yes,High
+18,Male,Central Chennai,Low,Student,Chips,3,2125,9,No,Moderate,10,6,No,No,22.8,Normal,Normal,No,Low
+44,Female,South Chennai,Middle,Office,Samosa,1,3513,2,Yes,Low,9,6,No,Yes,18.6,Normal,Normal,No,Low
+25,Female,South Chennai,Middle,Business,Pizza,6,3180,10,No,Low,2,7,No,Yes,22.2,Normal,Normal,No,Low
+44,Male,North Chennai,Middle,Student,Shawarma,12,3239,7,No,Moderate,8,7,Yes,No,25.4,Elevated,Normal,No,Medium
+45,Female,South Chennai,Low,Business,Shawarma,14,2314,1,No,Low,6,6,No,Yes,33.3,High,Diabetic,Yes,High
+38,Male,South Chennai,Low,IT,Pizza,8,2013,10,Yes,Moderate,8,6,Yes,No,26.4,Elevated,Normal,Yes,Medium
+23,Male,South Chennai,Middle,Business,Chips,6,1873,7,Yes,Low,10,4,No,Yes,20.5,Normal,Normal,No,Low
+17,Female,North Chennai,High,Labor,Samosa,11,3386,10,No,Moderate,3,4,Yes,No,27.8,High,Pre-diabetic,Yes,High
+45,Female,Central Chennai,Low,Business,Fried Rice,5,3402,4,Yes,Low,12,8,No,Yes,23.1,Elevated,Normal,Yes,Medium
+54,Female,South Chennai,Middle,Student,Pizza,14,2308,1,Yes,Low,5,7,Yes,No,28.0,High,Diabetic,Yes,High
+51,Female,North Chennai,Low,Student,Burger,9,2131,6,Yes,Low,5,7,No,Yes,25.2,Elevated,Normal,No,Medium
+50,Female,North Chennai,Low,Business,Chips,0,2916,1,Yes,High,3,6,No,No,15.1,Normal,Normal,No,Low
+38,Female,Central Chennai,High,Student,Shawarma,10,2487,5,Yes,High,4,6,No,No,23.2,Elevated,Normal,Yes,Medium
+45,Female,South Chennai,Middle,Student,Pizza,9,2456,9,No,Low,12,8,Yes,Yes,24.9,Elevated,Normal,No,Medium
+20,Male,South Chennai,Low,Business,Shawarma,8,3342,2,Yes,Moderate,9,7,Yes,Yes,25.2,Elevated,Normal,No,Medium
+16,Female,Central Chennai,Middle,Office,Chips,4,3092,8,Yes,Moderate,10,4,Yes,No,24.3,Elevated,Normal,No,Medium
+34,Male,Central Chennai,Low,Office,Shawarma,10,3199,2,No,High,7,5,No,No,27.0,High,Pre-diabetic,Yes,High
+42,Female,North Chennai,Middle,IT,Pizza,4,2827,10,Yes,Low,11,8,No,Yes,23.3,Elevated,Normal,Yes,Medium
+25,Female,North Chennai,Middle,Student,Chips,5,2961,2,Yes,Moderate,3,5,Yes,Yes,22.9,Normal,Normal,No,Low
+18,Male,Central Chennai,Low,Business,Burger,8,3054,4,No,Low,3,4,Yes,Yes,22.5,Normal,Normal,No,Low
+29,Female,South Chennai,Low,Student,Pizza,12,2399,6,No,Low,8,4,No,Yes,30.5,High,Pre-diabetic,Yes,High
+20,Female,North Chennai,Middle,Labor,Fried Rice,7,3352,7,No,High,9,5,Yes,No,25.9,Elevated,Normal,No,Medium
+44,Male,North Chennai,High,Student,Samosa,7,2875,10,No,Moderate,9,8,Yes,No,27.2,High,Pre-diabetic,Yes,High
+52,Female,South Chennai,High,Student,Pizza,13,3469,6,Yes,Low,7,5,Yes,No,30.4,High,Diabetic,Yes,High
+16,Female,North Chennai,Low,Office,Chips,7,3546,8,No,Low,11,8,Yes,No,21.6,Normal,Normal,No,Low
+29,Female,South Chennai,Middle,Business,Samosa,0,2124,4,Yes,Moderate,9,8,Yes,No,16.3,Normal,Normal,No,Low
+25,Male,South Chennai,Middle,Student,Pizza,0,2791,9,No,Moderate,2,6,Yes,No,12.9,Normal,Normal,No,Low
+22,Female,South Chennai,Middle,Office,Burger,7,3554,10,Yes,Low,10,7,No,Yes,25.2,Elevated,Normal,Yes,Medium
+40,Female,Central Chennai,Middle,IT,Burger,4,2516,2,No,High,2,7,No,Yes,23.2,Elevated,Normal,Yes,Medium
+59,Female,Central Chennai,High,Office,Fried Rice,8,2522,5,No,Low,4,4,No,No,20.0,Normal,Normal,No,Low
+58,Female,Central Chennai,High,Office,Shawarma,1,2076,4,No,Low,10,6,No,Yes,22.5,Normal,Normal,No,Low
+19,Male,South Chennai,Middle,Office,Samosa,8,2335,3,Yes,High,12,7,Yes,Yes,26.5,Elevated,Normal,Yes,Medium
+20,Male,South Chennai,Middle,Student,Chips,11,3309,1,Yes,Low,6,8,No,Yes,24.5,Elevated,Normal,No,Medium
+40,Female,Central Chennai,Middle,Student,Chips,13,3339,6,No,Low,10,8,No,Yes,29.8,High,Diabetic,Yes,High
+18,Female,North Chennai,Low,IT,Shawarma,7,1951,4,No,Moderate,10,5,No,No,22.7,Normal,Normal,No,Low
+33,Male,South Chennai,Middle,Labor,Burger,8,2754,3,Yes,High,7,5,Yes,No,26.0,Elevated,Normal,Yes,Medium
+34,Male,North Chennai,Middle,Labor,Burger,3,3306,7,No,Low,12,8,No,Yes,20.8,Normal,Normal,No,Low
+47,Female,North Chennai,Middle,Labor,Pizza,0,2058,8,No,High,2,8,Yes,Yes,16.7,Normal,Normal,No,Low
+34,Male,South Chennai,Low,IT,Fried Rice,0,2123,8,Yes,Moderate,11,5,No,No,16.9,Normal,Normal,No,Low
+26,Female,South Chennai,Low,Labor,Samosa,4,2816,2,No,Low,8,7,No,Yes,19.6,Normal,Normal,No,Low
+15,Male,North Chennai,High,Labor,Fried Rice,1,2668,2,Yes,Moderate,7,4,No,No,20.1,Normal,Normal,No,Low
+40,Male,North Chennai,Low,Office,Fried Rice,13,2991,4,Yes,Low,10,5,No,No,29.2,High,Pre-diabetic,Yes,High
+28,Male,Central Chennai,Middle,Student,Pizza,7,2487,4,Yes,Low,8,7,No,Yes,24.1,Elevated,Normal,Yes,Medium
+52,Male,Central Chennai,Low,Student,Fried Rice,9,2109,9,No,Moderate,12,7,No,No,27.3,High,Pre-diabetic,Yes,High
+51,Female,South Chennai,Low,Office,Shawarma,10,2602,1,No,High,5,7,Yes,No,25.5,Elevated,Normal,No,Medium
+25,Male,Central Chennai,Low,Office,Pizza,4,3302,0,Yes,Low,8,6,No,Yes,23.7,Elevated,Normal,No,Medium
+50,Male,Central Chennai,Low,Office,Shawarma,4,2879,7,No,Low,3,6,Yes,Yes,20.0,Normal,Normal,No,Low
+27,Female,Central Chennai,High,Student,Pizza,1,2419,2,No,Moderate,7,7,No,No,17.8,Normal,Normal,No,Low
+57,Male,Central Chennai,Low,Labor,Fried Rice,6,2272,0,No,Low,7,8,Yes,Yes,21.1,Normal,Normal,No,Low
+17,Male,North Chennai,High,Office,Shawarma,12,3119,0,Yes,Low,3,6,No,No,29.7,High,Diabetic,Yes,High
+47,Female,South Chennai,Middle,IT,Shawarma,7,2260,10,No,Low,5,5,No,No,22.4,Normal,Normal,No,Low
+20,Male,Central Chennai,Middle,Office,Shawarma,9,3147,1,Yes,Moderate,9,6,No,Yes,28.6,High,Diabetic,Yes,High
+24,Female,North Chennai,Middle,Business,Pizza,12,2613,5,Yes,Low,9,8,No,Yes,28.5,High,Diabetic,Yes,High
+19,Female,North Chennai,Middle,Office,Chips,0,2645,5,Yes,Low,9,4,Yes,No,24.0,Elevated,Normal,No,Medium
+37,Female,North Chennai,Middle,Student,Fried Rice,1,2964,2,Yes,High,9,6,No,No,17.6,Normal,Normal,No,Low
+24,Female,Central Chennai,Low,Office,Shawarma,9,2466,3,No,High,2,7,Yes,No,27.0,High,Pre-diabetic,Yes,High
+58,Male,Central Chennai,Middle,Business,Samosa,3,2061,1,Yes,Moderate,3,7,No,No,20.2,Normal,Normal,No,Low
+16,Female,South Chennai,High,IT,Chips,4,3243,1,No,Low,5,7,No,No,19.5,Normal,Normal,No,Low
+27,Male,Central Chennai,High,Labor,Samosa,12,3567,6,Yes,Moderate,10,4,No,Yes,30.6,High,Diabetic,Yes,High
+54,Male,Central Chennai,High,Office,Fried Rice,1,3064,0,Yes,Low,4,8,No,No,18.2,Normal,Normal,No,Low
+16,Male,North Chennai,Middle,Business,Fried Rice,0,2154,6,No,Low,7,5,Yes,No,17.2,Normal,Normal,No,Low
+34,Male,South Chennai,Middle,Business,Shawarma,8,2569,0,No,Moderate,8,8,No,No,25.3,Elevated,Normal,No,Medium
+15,Male,Central Chennai,Middle,IT,Shawarma,13,3584,5,Yes,Low,9,4,No,No,32.6,High,Pre-diabetic,Yes,High
+51,Male,Central Chennai,Middle,Student,Pizza,0,3412,2,Yes,Low,8,7,No,No,18.5,Normal,Normal,No,Low
+23,Male,North Chennai,Low,Office,Chips,12,1979,7,Yes,Low,4,8,Yes,No,26.4,Elevated,Normal,No,Medium
+31,Male,North Chennai,Middle,Business,Chips,14,1865,5,Yes,Low,7,5,No,Yes,29.5,High,Diabetic,Yes,High
+23,Male,Central Chennai,Low,IT,Shawarma,3,2619,10,No,Low,6,7,Yes,No,19.6,Normal,Normal,No,Low
+25,Male,South Chennai,Low,Labor,Fried Rice,1,3171,1,No,High,11,5,No,Yes,21.8,Normal,Normal,No,Low
+29,Female,South Chennai,High,Business,Shawarma,10,1970,7,Yes,Low,5,6,Yes,Yes,24.7,Elevated,Normal,Yes,Medium
+38,Female,North Chennai,Low,IT,Fried Rice,3,2273,4,No,Low,2,5,No,No,20.4,Normal,Normal,No,Low
+52,Female,North Chennai,Low,Student,Fried Rice,7,2333,7,No,Low,8,7,Yes,Yes,20.7,Normal,Normal,No,Low
+49,Male,Central Chennai,Low,Student,Shawarma,7,3190,7,Yes,High,9,6,No,No,25.5,Elevated,Normal,No,Medium
+44,Female,North Chennai,High,Business,Burger,14,2930,5,Yes,Moderate,3,7,Yes,No,30.6,High,Pre-diabetic,Yes,High
+45,Female,Central Chennai,Middle,Business,Chips,10,2238,1,No,Low,8,7,No,Yes,30.6,High,Pre-diabetic,Yes,High
+19,Female,South Chennai,Middle,Office,Samosa,11,2634,7,No,High,7,6,No,No,29.4,High,Diabetic,Yes,High
+58,Male,South Chennai,High,IT,Fried Rice,8,2026,10,Yes,Low,6,5,No,No,24.1,Elevated,Normal,Yes,Medium
+28,Male,Central Chennai,High,Business,Fried Rice,12,3267,5,Yes,Low,5,4,Yes,No,25.5,Elevated,Normal,No,Medium
+25,Male,North Chennai,Low,Office,Burger,14,2241,5,Yes,Low,3,4,No,No,31.0,High,Diabetic,Yes,High
+23,Male,South Chennai,Middle,Office,Samosa,10,2195,7,No,Low,11,4,Yes,No,27.3,High,Pre-diabetic,Yes,High
+48,Female,North Chennai,Middle,Business,Pizza,14,2527,0,Yes,Low,7,4,Yes,Yes,31.5,High,Pre-diabetic,Yes,High
+26,Female,South Chennai,Middle,Student,Burger,11,3404,1,Yes,Moderate,6,8,No,Yes,25.3,Elevated,Normal,No,Medium
+49,Female,Central Chennai,Low,IT,Samosa,4,1883,8,No,Low,3,4,Yes,No,20.7,Normal,Normal,No,Low
+49,Female,Central Chennai,High,IT,Burger,6,3438,10,No,Moderate,11,6,Yes,No,20.4,Normal,Normal,No,Low
+15,Male,Central Chennai,Middle,Student,Fried Rice,2,3374,7,No,Low,8,4,No,Yes,18.1,Normal,Normal,No,Low
+54,Male,South Chennai,Low,Business,Chips,9,2836,6,Yes,Low,7,7,No,No,23.0,Elevated,Normal,No,Medium
